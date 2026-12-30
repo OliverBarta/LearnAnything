@@ -1,0 +1,21 @@
+{
+  "title": "Topic title",
+  "description": "One line about this topic",
+  "icon": "book.fill",
+  "color": "blue",
+  "roadmap": [
+    {
+      "id": "first-stop",
+      "title": "Stop title",
+      "articles": ["article-name"],
+      "questions": [
+        {
+          "question": "Write the question here",
+          "answers": ["Answer 1", "Answer 2", "Answer 3", "Answer 4"],
+          "correct": "Answer 1",
+          "article": "article-name"
+        }
+      ]
+    }
+  ]
+}

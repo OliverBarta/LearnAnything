@@ -1,0 +1,4248 @@
+{
+  "title": "Physics 3: Electricity, Magnetism and Optics",
+  "description": "Introduction to the fundamental laws of electricity, magnetism, and optics; electric fields, voltage, resistance, current, properties of conductors and semiconductors, capacitance, properties of dielectrics, magnetic fields, Faraday's Law and inductance, properties of magnetic materials; electromagnetic waves and the nature of light, geometrical optics; reflection and refraction, physical optics; interference and diffraction.",
+  "icon": "book.fill",
+  "color": "blue",
+  "roadmap": [
+    {
+      "id": "charge",
+      "title": "Electric charge",
+      "articles": [
+        "electric-charge",
+        "conductors-insulators-and-charging-by-induction"
+      ],
+      "next": [
+        "coulomb"
+      ],
+      "questions": [
+        {
+          "question": "How do two electric charges act on each other?",
+          "answers": [
+            "Like charges repel, unlike charges attract",
+            "Like charges attract, unlike charges repel",
+            "All charges attract each other",
+            "Only unlike charges act on each other"
+          ],
+          "correct": "Like charges repel, unlike charges attract",
+          "article": "electric-charge"
+        },
+        {
+          "question": "What happens to the force between two charges as they move apart?",
+          "answers": [
+            "It falls with the square of the distance",
+            "It falls in proportion to the distance",
+            "It stays the same",
+            "It grows with the square of the distance"
+          ],
+          "correct": "It falls with the square of the distance",
+          "article": "electric-charge"
+        },
+        {
+          "question": "What does it mean for a large object to be negatively charged?",
+          "answers": [
+            "It has extra electrons",
+            "It has lost protons",
+            "It has lost electrons",
+            "It has extra neutrons"
+          ],
+          "correct": "It has extra electrons",
+          "article": "electric-charge"
+        },
+        {
+          "question": "What is the size of the charge on one electron?",
+          "answers": [
+            "1.602 × 10⁻¹⁹ C",
+            "9.11 × 10⁻³¹ C",
+            "8.85 × 10⁻¹² C",
+            "6.02 × 10²³ C"
+          ],
+          "correct": "1.602 × 10⁻¹⁹ C",
+          "article": "electric-charge"
+        },
+        {
+          "question": "You rub a glass rod with silk and the rod becomes positive. What happened?",
+          "answers": [
+            "Electrons moved from the rod to the silk",
+            "Protons moved from the silk to the rod",
+            "Positive charge was created by friction",
+            "Electrons moved from the silk to the rod"
+          ],
+          "correct": "Electrons moved from the rod to the silk",
+          "article": "electric-charge"
+        },
+        {
+          "question": "What does conservation of charge say?",
+          "answers": [
+            "The net charge of a closed system stays constant",
+            "The number of electrons in an object never changes",
+            "Every object is electrically neutral",
+            "Charge can be created but not destroyed"
+          ],
+          "correct": "The net charge of a closed system stays constant",
+          "article": "electric-charge"
+        },
+        {
+          "question": "What makes a material a conductor?",
+          "answers": [
+            "Charge can move freely through it",
+            "It holds charge fixed in place",
+            "It always carries a net charge",
+            "It has no electrons"
+          ],
+          "correct": "Charge can move freely through it",
+          "article": "conductors-insulators-and-charging-by-induction"
+        },
+        {
+          "question": "A charged rod attracts a neutral scrap of paper. Why?",
+          "answers": [
+            "The rod polarizes the paper, and the nearer opposite charge is pulled harder",
+            "The paper already carries an opposite net charge of its own",
+            "Gravity between the rod and paper gets stronger",
+            "The rod first gives the paper some of its own charge"
+          ],
+          "correct": "The rod polarizes the paper, and the nearer opposite charge is pulled harder",
+          "article": "conductors-insulators-and-charging-by-induction"
+        },
+        {
+          "question": "You charge a metal sphere by induction using a negative rod and a ground wire. What charge does the sphere end up with?",
+          "answers": [
+            "Positive",
+            "Negative",
+            "Zero",
+            "It alternates between positive and negative"
+          ],
+          "correct": "Positive",
+          "article": "conductors-insulators-and-charging-by-induction"
+        }
+      ]
+    },
+    {
+      "id": "coulomb",
+      "title": "Coulomb's law",
+      "articles": [
+        "coulombs-law"
+      ],
+      "next": [
+        "field"
+      ],
+      "questions": [
+        {
+          "question": "Which expression gives the size of the force between two point charges?",
+          "answers": [
+            "(1/4πε₀) |q₁q₂|/r²",
+            "(1/4πε₀) |q₁q₂|/r",
+            "(1/4πε₀) |q₁ + q₂|/r²",
+            "4πε₀ |q₁q₂| r²"
+          ],
+          "correct": "(1/4πε₀) |q₁q₂|/r²",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "You double the distance between two point charges. The force becomes:",
+          "answers": [
+            "One quarter as large",
+            "Half as large",
+            "Twice as large",
+            "Four times as large"
+          ],
+          "correct": "One quarter as large",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "You double both charges and keep the distance the same. The force becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Eight times as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "Charge A is 5 times bigger than charge B. How do the forces they exert on each other compare?",
+          "answers": [
+            "They are equal in size and opposite in direction",
+            "A pushes B 5 times harder than B pushes A",
+            "B pushes A 5 times harder than A pushes B",
+            "A pushes B 25 times harder than B pushes A"
+          ],
+          "correct": "They are equal in size and opposite in direction",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "Along which line does the Coulomb force between two point charges act?",
+          "answers": [
+            "The line joining the two charges",
+            "A line perpendicular to the one joining them",
+            "A circle around the larger charge",
+            "Always vertically"
+          ],
+          "correct": "The line joining the two charges",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "Two charges of 1.0 μC sit 0.10 m apart. What is the force between them? (1/4πε₀ = 8.99 × 10⁹ N·m²/C²)",
+          "answers": [
+            "0.90 N",
+            "0.090 N",
+            "9.0 N",
+            "90 N"
+          ],
+          "correct": "0.90 N",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "How do you find the net electric force on a charge from several other charges?",
+          "answers": [
+            "Add the separate Coulomb forces as vectors",
+            "Add the sizes of the forces and ignore direction",
+            "Use only the nearest charge",
+            "Multiply the separate forces together"
+          ],
+          "correct": "Add the separate Coulomb forces as vectors",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "What must be true of the source charges for this section's method to be electrostatics?",
+          "answers": [
+            "They are at rest with respect to each other",
+            "They all have the same sign",
+            "They are all electrons",
+            "They move at constant speed"
+          ],
+          "correct": "They are at rest with respect to each other",
+          "article": "coulombs-law"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "title": "Electric field",
+      "articles": [
+        "electric-field",
+        "electric-field-lines"
+      ],
+      "next": [
+        "distributions",
+        "dipoles"
+      ],
+      "questions": [
+        {
+          "question": "How is the electric field at a point defined?",
+          "answers": [
+            "Force per unit of test charge at that point",
+            "Energy per unit of test charge at that point",
+            "Total charge per unit area",
+            "Force times the test charge"
+          ],
+          "correct": "Force per unit of test charge at that point",
+          "article": "electric-field"
+        },
+        {
+          "question": "Which way does the electric field point around a positive point charge?",
+          "answers": [
+            "Away from the charge",
+            "Toward the charge",
+            "In circles around the charge",
+            "It has no direction"
+          ],
+          "correct": "Away from the charge",
+          "article": "electric-field"
+        },
+        {
+          "question": "A field of 200 N/C acts on a charge of 3.0 μC. What is the force on it?",
+          "answers": [
+            "6.0 × 10⁻⁴ N",
+            "6.7 × 10⁷ N",
+            "1.5 × 10⁻⁸ N",
+            "6.0 × 10² N"
+          ],
+          "correct": "6.0 × 10⁻⁴ N",
+          "article": "electric-field"
+        },
+        {
+          "question": "An electron is placed in an electric field that points right. Which way is the force on it?",
+          "answers": [
+            "Left",
+            "Right",
+            "Up",
+            "There is no force"
+          ],
+          "correct": "Left",
+          "article": "electric-field"
+        },
+        {
+          "question": "What does it mean that the electric field obeys superposition?",
+          "answers": [
+            "The net field is the vector sum of each charge's field",
+            "The strongest charge sets the whole field",
+            "Fields from different charges cancel",
+            "The net field is the average of each charge's field"
+          ],
+          "correct": "The net field is the vector sum of each charge's field",
+          "article": "electric-field"
+        },
+        {
+          "question": "Two equal positive charges sit some distance apart. What is the field exactly halfway between them?",
+          "answers": [
+            "Zero",
+            "Twice the field of one charge",
+            "Half the field of one charge",
+            "It points toward the left charge"
+          ],
+          "correct": "Zero",
+          "article": "electric-field"
+        },
+        {
+          "question": "What does the density of field lines show?",
+          "answers": [
+            "The strength of the field",
+            "The sign of the test charge",
+            "The speed of a charge",
+            "The voltage of the battery"
+          ],
+          "correct": "The strength of the field",
+          "article": "electric-field-lines"
+        },
+        {
+          "question": "Where do electric field lines start and end?",
+          "answers": [
+            "Start on positive charges, end on negative charges",
+            "Start on negative charges, end on positive charges",
+            "They always form closed loops",
+            "They start and end on neutral objects"
+          ],
+          "correct": "Start on positive charges, end on negative charges",
+          "article": "electric-field-lines"
+        },
+        {
+          "question": "Why can't two electric field lines cross?",
+          "answers": [
+            "The field would have two directions at one point",
+            "The field would cancel to zero at that point",
+            "The charges would have to touch",
+            "The potential would be negative at that point"
+          ],
+          "correct": "The field would have two directions at one point",
+          "article": "electric-field-lines"
+        }
+      ]
+    },
+    {
+      "id": "distributions",
+      "title": "Charge distributions",
+      "articles": [
+        "calculating-electric-fields-of-charge-distributions"
+      ],
+      "next": [
+        "flux"
+      ],
+      "questions": [
+        {
+          "question": "Which charge density describes a thin charged wire?",
+          "answers": [
+            "Linear density λ, in C/m",
+            "Surface density σ, in C/m²",
+            "Volume density ρ, in C/m³",
+            "Current density J, in A/m²"
+          ],
+          "correct": "Linear density λ, in C/m",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "How do you find the field of a continuous charge distribution?",
+          "answers": [
+            "Integrate the field of tiny pieces dq",
+            "Put all the charge at the nearest point",
+            "Divide the total charge by the volume",
+            "Multiply the total charge by the area"
+          ],
+          "correct": "Integrate the field of tiny pieces dq",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "What is dq for a small patch of a charged sheet?",
+          "answers": [
+            "σ dA",
+            "λ dl",
+            "ρ dV",
+            "σ dl"
+          ],
+          "correct": "σ dA",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "How does the field of an infinite straight charged wire change with distance z?",
+          "answers": [
+            "As 1/z",
+            "As 1/z²",
+            "As 1/z³",
+            "It doesn't change"
+          ],
+          "correct": "As 1/z",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "What is the field of an infinite plane with surface charge density σ?",
+          "answers": [
+            "σ/(2ε₀)",
+            "σ/(4πε₀)",
+            "2σ/ε₀",
+            "σ/(ε₀z)"
+          ],
+          "correct": "σ/(2ε₀)",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "You move twice as far from an infinite charged plane. What happens to the field?",
+          "answers": [
+            "It stays the same",
+            "It halves",
+            "It drops to a quarter",
+            "It doubles"
+          ],
+          "correct": "It stays the same",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "Between two infinite planes with equal and opposite charge, the field is σ/ε₀. What is it outside them?",
+          "answers": [
+            "Zero",
+            "σ/ε₀",
+            "σ/(2ε₀)",
+            "2σ/ε₀"
+          ],
+          "correct": "Zero",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        },
+        {
+          "question": "Seen from very far away, the field of a finite charged disk looks like that of:",
+          "answers": [
+            "A point charge",
+            "An infinite plane",
+            "An infinite wire",
+            "A dipole"
+          ],
+          "correct": "A point charge",
+          "article": "calculating-electric-fields-of-charge-distributions"
+        }
+      ]
+    },
+    {
+      "id": "dipoles",
+      "title": "Electric dipoles",
+      "articles": [
+        "electric-dipoles"
+      ],
+      "next": [
+        "flux"
+      ],
+      "questions": [
+        {
+          "question": "What is an electric dipole?",
+          "answers": [
+            "Two equal and opposite charges a fixed distance apart",
+            "Two equal positive charges a fixed distance apart",
+            "A single charge that changes sign",
+            "A ring of uniform charge"
+          ],
+          "correct": "Two equal and opposite charges a fixed distance apart",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "How is the dipole moment defined?",
+          "answers": [
+            "Charge times separation",
+            "Charge divided by separation",
+            "Charge times separation squared",
+            "Force times separation"
+          ],
+          "correct": "Charge times separation",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "Which way does the dipole moment vector point?",
+          "answers": [
+            "From the negative charge to the positive charge",
+            "From the positive charge to the negative charge",
+            "Perpendicular to the line joining the charges",
+            "Always along the external field"
+          ],
+          "correct": "From the negative charge to the positive charge",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "What does a uniform external field do to a permanent dipole?",
+          "answers": [
+            "Turns it, but gives no net force",
+            "Pushes it along the field without turning it",
+            "Nothing at all",
+            "Pulls its charges together"
+          ],
+          "correct": "Turns it, but gives no net force",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "Which expression gives the torque on a dipole in a field?",
+          "answers": [
+            "p⃗ × E⃗",
+            "p⃗ · E⃗",
+            "qE⃗",
+            "p⃗/E⃗"
+          ],
+          "correct": "p⃗ × E⃗",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "At what angle between p⃗ and E⃗ is the torque largest?",
+          "answers": [
+            "90°",
+            "0°",
+            "45°",
+            "180°"
+          ],
+          "correct": "90°",
+          "article": "electric-dipoles"
+        },
+        {
+          "question": "What happens to a nonpolar atom in an external electric field?",
+          "answers": [
+            "It gains an induced dipole",
+            "It gains a net charge",
+            "It becomes a conductor",
+            "It loses all its electrons"
+          ],
+          "correct": "It gains an induced dipole",
+          "article": "electric-dipoles"
+        }
+      ]
+    },
+    {
+      "id": "flux",
+      "title": "Flux and Gauss's law",
+      "articles": [
+        "electric-flux",
+        "explaining-gausss-law"
+      ],
+      "next": [
+        "gauss-use"
+      ],
+      "questions": [
+        {
+          "question": "What does electric flux through a surface measure?",
+          "answers": [
+            "How much field passes through the surface",
+            "How much charge sits on the surface",
+            "How fast charge moves across the surface",
+            "The energy stored on the surface"
+          ],
+          "correct": "How much field passes through the surface",
+          "article": "electric-flux"
+        },
+        {
+          "question": "A uniform field E passes through a flat area A at angle θ to the area's normal. What is the flux?",
+          "answers": [
+            "EA cos θ",
+            "EA sin θ",
+            "EA tan θ",
+            "E/(A cos θ)"
+          ],
+          "correct": "EA cos θ",
+          "article": "electric-flux"
+        },
+        {
+          "question": "A flat loop is turned so that the field runs parallel to its surface. What is the flux through it?",
+          "answers": [
+            "Zero",
+            "EA",
+            "EA/2",
+            "Its largest possible value"
+          ],
+          "correct": "Zero",
+          "article": "electric-flux"
+        },
+        {
+          "question": "A 4.0 N/C field passes straight through a 2.0 m² surface. What is the flux?",
+          "answers": [
+            "8.0 N·m²/C",
+            "2.0 N·m²/C",
+            "0.50 N·m²/C",
+            "16 N·m²/C"
+          ],
+          "correct": "8.0 N·m²/C",
+          "article": "electric-flux"
+        },
+        {
+          "question": "For a closed surface, which way does the area vector point?",
+          "answers": [
+            "Outward",
+            "Inward",
+            "Along the field",
+            "Toward the nearest charge"
+          ],
+          "correct": "Outward",
+          "article": "electric-flux"
+        },
+        {
+          "question": "What does Gauss's law relate?",
+          "answers": [
+            "Flux through a closed surface and the charge inside",
+            "Field along a closed loop and the current inside",
+            "Force on a charge and the speed it moves at",
+            "Voltage between two points and their distance"
+          ],
+          "correct": "Flux through a closed surface and the charge inside",
+          "article": "explaining-gausss-law"
+        },
+        {
+          "question": "A closed surface contains +3q and −q. What is the net flux through it?",
+          "answers": [
+            "2q/ε₀",
+            "4q/ε₀",
+            "3q/ε₀",
+            "Zero"
+          ],
+          "correct": "2q/ε₀",
+          "article": "explaining-gausss-law"
+        },
+        {
+          "question": "A charge sits outside a closed surface that has nothing inside. What net flux does it cause through the surface?",
+          "answers": [
+            "Zero",
+            "q/ε₀",
+            "−q/ε₀",
+            "It depends on the distance"
+          ],
+          "correct": "Zero",
+          "article": "explaining-gausss-law"
+        },
+        {
+          "question": "You double the radius of a sphere centred on a point charge. What happens to the flux through it?",
+          "answers": [
+            "It stays the same",
+            "It doubles",
+            "It drops to a quarter",
+            "It grows four times"
+          ],
+          "correct": "It stays the same",
+          "article": "explaining-gausss-law"
+        }
+      ]
+    },
+    {
+      "id": "gauss-use",
+      "title": "Using Gauss's law",
+      "articles": [
+        "applying-gausss-law",
+        "conductors-in-electrostatic-equilibrium"
+      ],
+      "next": [
+        "potential"
+      ],
+      "questions": [
+        {
+          "question": "When is Gauss's law most useful for finding E?",
+          "answers": [
+            "When the charge has spherical, cylindrical or planar symmetry",
+            "Whenever you know the total charge, whatever its shape",
+            "Only when the charge is moving at a steady speed",
+            "Only when the net charge is zero"
+          ],
+          "correct": "When the charge has spherical, cylindrical or planar symmetry",
+          "article": "applying-gausss-law"
+        },
+        {
+          "question": "Which Gaussian surface suits a long uniformly charged rod?",
+          "answers": [
+            "A cylinder around the rod",
+            "A cube around the rod",
+            "A sphere centred on the rod",
+            "A flat disk beside the rod"
+          ],
+          "correct": "A cylinder around the rod",
+          "article": "applying-gausss-law"
+        },
+        {
+          "question": "What is the field outside a uniformly charged sphere like?",
+          "answers": [
+            "The same as if all its charge were at the centre",
+            "Zero",
+            "The same at every distance",
+            "It grows with distance from the centre"
+          ],
+          "correct": "The same as if all its charge were at the centre",
+          "article": "applying-gausss-law"
+        },
+        {
+          "question": "Inside a solid sphere with uniform charge density, how does E change with distance r from the centre?",
+          "answers": [
+            "It grows in proportion to r",
+            "It falls as 1/r²",
+            "It is zero",
+            "It stays constant"
+          ],
+          "correct": "It grows in proportion to r",
+          "article": "applying-gausss-law"
+        },
+        {
+          "question": "What is the electric field inside a conductor in electrostatic equilibrium?",
+          "answers": [
+            "Zero",
+            "σ/ε₀",
+            "σ/(2ε₀)",
+            "The same as the external field"
+          ],
+          "correct": "Zero",
+          "article": "conductors-in-electrostatic-equilibrium"
+        },
+        {
+          "question": "Where does excess charge on a conductor end up?",
+          "answers": [
+            "On its surface",
+            "Spread evenly through its volume",
+            "At its centre",
+            "At its lowest point"
+          ],
+          "correct": "On its surface",
+          "article": "conductors-in-electrostatic-equilibrium"
+        },
+        {
+          "question": "What is the field just outside a conductor with surface charge density σ?",
+          "answers": [
+            "σ/ε₀",
+            "σ/(2ε₀)",
+            "2σ/ε₀",
+            "Zero"
+          ],
+          "correct": "σ/ε₀",
+          "article": "conductors-in-electrostatic-equilibrium"
+        },
+        {
+          "question": "Which way does the field point right at the surface of a conductor in equilibrium?",
+          "answers": [
+            "Perpendicular to the surface",
+            "Parallel to the surface",
+            "At 45° to the surface",
+            "Any direction"
+          ],
+          "correct": "Perpendicular to the surface",
+          "article": "conductors-in-electrostatic-equilibrium"
+        },
+        {
+          "question": "A charge +q is held inside a cavity in a neutral conductor. What charge appears on the cavity wall?",
+          "answers": [
+            "−q",
+            "+q",
+            "Zero",
+            "−2q"
+          ],
+          "correct": "−q",
+          "article": "conductors-in-electrostatic-equilibrium"
+        }
+      ]
+    },
+    {
+      "id": "potential",
+      "title": "Electric potential",
+      "articles": [
+        "electric-potential-energy",
+        "electric-potential-and-potential-difference"
+      ],
+      "next": [
+        "potential-calc"
+      ],
+      "questions": [
+        {
+          "question": "What does it mean that the electric force is conservative?",
+          "answers": [
+            "The work it does doesn't depend on the path",
+            "It never does any work",
+            "It always points the same way",
+            "It acts only on moving charges"
+          ],
+          "correct": "The work it does doesn't depend on the path",
+          "article": "electric-potential-energy"
+        },
+        {
+          "question": "Which expression gives the potential energy of two point charges?",
+          "answers": [
+            "k qQ/r",
+            "k qQ/r²",
+            "k qQ r",
+            "k (q + Q)/r"
+          ],
+          "correct": "k qQ/r",
+          "article": "electric-potential-energy"
+        },
+        {
+          "question": "Two positive charges are pushed closer together. What happens to their potential energy?",
+          "answers": [
+            "It increases",
+            "It decreases",
+            "It stays the same",
+            "It becomes negative"
+          ],
+          "correct": "It increases",
+          "article": "electric-potential-energy"
+        },
+        {
+          "question": "How do you find the potential energy of a system of several charges?",
+          "answers": [
+            "Add the energies of every pair",
+            "Add the energies of neighbours only",
+            "Use only the largest charge",
+            "Multiply the pair energies"
+          ],
+          "correct": "Add the energies of every pair",
+          "article": "electric-potential-energy"
+        },
+        {
+          "question": "What is electric potential?",
+          "answers": [
+            "Potential energy per unit charge",
+            "Electric force per unit charge",
+            "Potential energy per unit time",
+            "Electric charge per unit volume"
+          ],
+          "correct": "Potential energy per unit charge",
+          "article": "electric-potential-and-potential-difference"
+        },
+        {
+          "question": "How much energy does a 2.0 C charge gain moving through a potential difference of 12 V?",
+          "answers": [
+            "24 J",
+            "6.0 J",
+            "0.17 J",
+            "14 J"
+          ],
+          "correct": "24 J",
+          "article": "electric-potential-and-potential-difference"
+        },
+        {
+          "question": "What is one electron-volt?",
+          "answers": [
+            "The energy an electron gains across 1 V",
+            "The charge of one electron",
+            "The voltage across one atom",
+            "The energy of 1 C moved across 1 V"
+          ],
+          "correct": "The energy an electron gains across 1 V",
+          "article": "electric-potential-and-potential-difference"
+        },
+        {
+          "question": "Two plates 0.040 m apart have 25 V between them. What is the uniform field between them?",
+          "answers": [
+            "625 V/m",
+            "1.0 V/m",
+            "63 V/m",
+            "1600 V/m"
+          ],
+          "correct": "625 V/m",
+          "article": "electric-potential-and-potential-difference"
+        },
+        {
+          "question": "How are units of electric field related?",
+          "answers": [
+            "1 N/C = 1 V/m",
+            "1 N/C = 1 V·m",
+            "1 N/C = 1 J/C",
+            "1 N/C = 1 C/m"
+          ],
+          "correct": "1 N/C = 1 V/m",
+          "article": "electric-potential-and-potential-difference"
+        }
+      ]
+    },
+    {
+      "id": "potential-calc",
+      "title": "Finding potential",
+      "articles": [
+        "calculations-of-electric-potential",
+        "determining-field-from-potential",
+        "equipotential-surfaces-and-conductors"
+      ],
+      "next": [
+        "capacitors",
+        "current"
+      ],
+      "questions": [
+        {
+          "question": "How does the potential of a point charge change with distance?",
+          "answers": [
+            "As 1/r",
+            "As 1/r²",
+            "In proportion to r",
+            "It doesn't change"
+          ],
+          "correct": "As 1/r",
+          "article": "calculations-of-electric-potential"
+        },
+        {
+          "question": "Why is adding potentials easier than adding fields?",
+          "answers": [
+            "Potential is a scalar, so you just add numbers",
+            "Potential is always positive",
+            "Potential is always zero far from any charge",
+            "Potential is a vector with one component"
+          ],
+          "correct": "Potential is a scalar, so you just add numbers",
+          "article": "calculations-of-electric-potential"
+        },
+        {
+          "question": "Equal charges +q and −q sit some distance apart. What is the potential halfway between them?",
+          "answers": [
+            "Zero",
+            "2kq/r",
+            "−2kq/r",
+            "kq/r²"
+          ],
+          "correct": "Zero",
+          "article": "calculations-of-electric-potential"
+        },
+        {
+          "question": "Far from a dipole, how does the potential fall off along its axis?",
+          "answers": [
+            "As 1/r²",
+            "As 1/r",
+            "As 1/r³",
+            "Exponentially"
+          ],
+          "correct": "As 1/r²",
+          "article": "calculations-of-electric-potential"
+        },
+        {
+          "question": "How do you get the electric field from the potential?",
+          "answers": [
+            "E⃗ = −∇⃗V",
+            "E⃗ = ∇⃗V",
+            "E⃗ = V/q",
+            "E⃗ = −V²"
+          ],
+          "correct": "E⃗ = −∇⃗V",
+          "article": "determining-field-from-potential"
+        },
+        {
+          "question": "In some region V is the same everywhere. What is the electric field there?",
+          "answers": [
+            "Zero",
+            "V",
+            "Infinite",
+            "It can't be known"
+          ],
+          "correct": "Zero",
+          "article": "determining-field-from-potential"
+        },
+        {
+          "question": "If V = 5x (in volts, with x in metres), what is Eₓ?",
+          "answers": [
+            "−5 V/m",
+            "5 V/m",
+            "−5x V/m",
+            "0 V/m"
+          ],
+          "correct": "−5 V/m",
+          "article": "determining-field-from-potential"
+        },
+        {
+          "question": "How are equipotential surfaces placed relative to field lines?",
+          "answers": [
+            "Always perpendicular",
+            "Always parallel",
+            "At 45°",
+            "There is no fixed relation"
+          ],
+          "correct": "Always perpendicular",
+          "article": "equipotential-surfaces-and-conductors"
+        },
+        {
+          "question": "How much work does it take to move a charge along an equipotential?",
+          "answers": [
+            "None",
+            "qV",
+            "qEd",
+            "½qV"
+          ],
+          "correct": "None",
+          "article": "equipotential-surfaces-and-conductors"
+        },
+        {
+          "question": "Two charged metal spheres of different sizes are joined by a long wire. Which has the greater surface charge density?",
+          "answers": [
+            "The smaller sphere",
+            "The larger sphere",
+            "They are equal",
+            "Neither, because the charge disappears"
+          ],
+          "correct": "The smaller sphere",
+          "article": "equipotential-surfaces-and-conductors"
+        }
+      ]
+    },
+    {
+      "id": "capacitors",
+      "title": "Capacitors",
+      "articles": [
+        "capacitors-and-capacitance",
+        "capacitors-in-series-and-in-parallel"
+      ],
+      "next": [
+        "dielectrics"
+      ],
+      "questions": [
+        {
+          "question": "What is capacitance?",
+          "answers": [
+            "Charge stored per volt",
+            "Volts per unit of charge",
+            "Energy stored per second",
+            "Charge times voltage"
+          ],
+          "correct": "Charge stored per volt",
+          "article": "capacitors-and-capacitance"
+        },
+        {
+          "question": "A capacitor holds 36 μC at 12 V. What is its capacitance?",
+          "answers": [
+            "3.0 μF",
+            "0.33 μF",
+            "432 μF",
+            "24 μF"
+          ],
+          "correct": "3.0 μF",
+          "article": "capacitors-and-capacitance"
+        },
+        {
+          "question": "Which change increases the capacitance of a parallel-plate capacitor?",
+          "answers": [
+            "Making the plates larger",
+            "Moving the plates farther apart",
+            "Raising the voltage",
+            "Removing charge from the plates"
+          ],
+          "correct": "Making the plates larger",
+          "article": "capacitors-and-capacitance"
+        },
+        {
+          "question": "You double the voltage across a capacitor. What happens to its capacitance?",
+          "answers": [
+            "It stays the same",
+            "It doubles",
+            "It halves",
+            "It grows four times"
+          ],
+          "correct": "It stays the same",
+          "article": "capacitors-and-capacitance"
+        },
+        {
+          "question": "You halve the gap between the plates of a parallel-plate capacitor. Its capacitance:",
+          "answers": [
+            "Doubles",
+            "Halves",
+            "Stays the same",
+            "Drops to a quarter"
+          ],
+          "correct": "Doubles",
+          "article": "capacitors-and-capacitance"
+        },
+        {
+          "question": "Which quantity is the same for every capacitor in series?",
+          "answers": [
+            "Charge",
+            "Voltage",
+            "Capacitance",
+            "Stored energy"
+          ],
+          "correct": "Charge",
+          "article": "capacitors-in-series-and-in-parallel"
+        },
+        {
+          "question": "Which quantity is the same for every capacitor in parallel?",
+          "answers": [
+            "Voltage",
+            "Charge",
+            "Capacitance",
+            "Stored energy"
+          ],
+          "correct": "Voltage",
+          "article": "capacitors-in-series-and-in-parallel"
+        },
+        {
+          "question": "What is the equivalent capacitance of 2.0 μF and 6.0 μF in parallel?",
+          "answers": [
+            "8.0 μF",
+            "1.5 μF",
+            "4.0 μF",
+            "12 μF"
+          ],
+          "correct": "8.0 μF",
+          "article": "capacitors-in-series-and-in-parallel"
+        },
+        {
+          "question": "What is the equivalent capacitance of 3.0 μF and 6.0 μF in series?",
+          "answers": [
+            "2.0 μF",
+            "9.0 μF",
+            "4.5 μF",
+            "0.50 μF"
+          ],
+          "correct": "2.0 μF",
+          "article": "capacitors-in-series-and-in-parallel"
+        }
+      ]
+    },
+    {
+      "id": "dielectrics",
+      "title": "Energy and dielectrics",
+      "articles": [
+        "energy-stored-in-a-capacitor",
+        "capacitor-with-a-dielectric",
+        "molecular-model-of-a-dielectric"
+      ],
+      "next": [
+        "rc"
+      ],
+      "questions": [
+        {
+          "question": "Where is the energy in a charged capacitor stored?",
+          "answers": [
+            "In the electric field between the plates",
+            "In the wires",
+            "In the magnetic field around it",
+            "In the battery"
+          ],
+          "correct": "In the electric field between the plates",
+          "article": "energy-stored-in-a-capacitor"
+        },
+        {
+          "question": "Which expression gives the energy stored in a capacitor?",
+          "answers": [
+            "½CV²",
+            "CV²",
+            "½CV",
+            "½V²/C"
+          ],
+          "correct": "½CV²",
+          "article": "energy-stored-in-a-capacitor"
+        },
+        {
+          "question": "You double the voltage across a capacitor. Its stored energy becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Half as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "energy-stored-in-a-capacitor"
+        },
+        {
+          "question": "How much energy does a 10 μF capacitor store at 100 V?",
+          "answers": [
+            "0.050 J",
+            "0.10 J",
+            "0.0050 J",
+            "5.0 J"
+          ],
+          "correct": "0.050 J",
+          "article": "energy-stored-in-a-capacitor"
+        },
+        {
+          "question": "A dielectric with constant κ completely fills a capacitor. What happens to its capacitance?",
+          "answers": [
+            "It is multiplied by κ",
+            "It is divided by κ",
+            "It is multiplied by κ²",
+            "It stays the same"
+          ],
+          "correct": "It is multiplied by κ",
+          "article": "capacitor-with-a-dielectric"
+        },
+        {
+          "question": "A charged capacitor is disconnected from its battery, then filled with a dielectric. What happens to the voltage?",
+          "answers": [
+            "It drops",
+            "It rises",
+            "It stays the same",
+            "It goes to zero"
+          ],
+          "correct": "It drops",
+          "article": "capacitor-with-a-dielectric"
+        },
+        {
+          "question": "In that same disconnected capacitor, what happens to the stored energy?",
+          "answers": [
+            "It drops by a factor of κ",
+            "It grows by a factor of κ",
+            "It stays the same",
+            "It drops by a factor of κ²"
+          ],
+          "correct": "It drops by a factor of κ",
+          "article": "capacitor-with-a-dielectric"
+        },
+        {
+          "question": "Why is the field inside a dielectric weaker than in vacuum?",
+          "answers": [
+            "Induced surface charges make an opposing field",
+            "The dielectric conducts the charge away",
+            "The plates lose their charge",
+            "The dielectric blocks field lines like a metal"
+          ],
+          "correct": "Induced surface charges make an opposing field",
+          "article": "molecular-model-of-a-dielectric"
+        },
+        {
+          "question": "What does dielectric strength describe?",
+          "answers": [
+            "The field at which the insulator breaks down and conducts",
+            "How far the material can stretch",
+            "The charge the material holds without a field",
+            "The ratio of its capacitance to vacuum"
+          ],
+          "correct": "The field at which the insulator breaks down and conducts",
+          "article": "molecular-model-of-a-dielectric"
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "title": "Current and resistance",
+      "articles": [
+        "electrical-current",
+        "model-of-conduction-in-metals",
+        "resistivity-and-resistance",
+        "ohms-law",
+        "electrical-energy-and-power"
+      ],
+      "next": [
+        "circuits",
+        "semiconductors"
+      ],
+      "questions": [
+        {
+          "question": "What is electric current?",
+          "answers": [
+            "The rate at which charge flows",
+            "The amount of charge stored",
+            "The energy per unit charge",
+            "The speed of each electron"
+          ],
+          "correct": "The rate at which charge flows",
+          "article": "electrical-current"
+        },
+        {
+          "question": "A charge of 720 C passes a point in 4.00 s. What is the current?",
+          "answers": [
+            "180 A",
+            "2880 A",
+            "0.0056 A",
+            "724 A"
+          ],
+          "correct": "180 A",
+          "article": "electrical-current"
+        },
+        {
+          "question": "Which way does conventional current flow?",
+          "answers": [
+            "The way positive charge would move",
+            "The way electrons move",
+            "From low to high potential in a resistor",
+            "It has no direction"
+          ],
+          "correct": "The way positive charge would move",
+          "article": "electrical-current"
+        },
+        {
+          "question": "What is drift velocity?",
+          "answers": [
+            "The slow average velocity of charges along the wire",
+            "The speed of the electric signal",
+            "The random speed of electrons between collisions",
+            "The speed of light in the wire"
+          ],
+          "correct": "The slow average velocity of charges along the wire",
+          "article": "model-of-conduction-in-metals"
+        },
+        {
+          "question": "You double the length of a wire. What happens to its resistance?",
+          "answers": [
+            "It doubles",
+            "It halves",
+            "It stays the same",
+            "It grows four times"
+          ],
+          "correct": "It doubles",
+          "article": "resistivity-and-resistance"
+        },
+        {
+          "question": "You double the diameter of a wire. What happens to its resistance?",
+          "answers": [
+            "It drops to a quarter",
+            "It halves",
+            "It doubles",
+            "It grows four times"
+          ],
+          "correct": "It drops to a quarter",
+          "article": "resistivity-and-resistance"
+        },
+        {
+          "question": "What usually happens to the resistivity of a metal when it warms up?",
+          "answers": [
+            "It increases",
+            "It decreases",
+            "It drops to zero",
+            "It stays the same"
+          ],
+          "correct": "It increases",
+          "article": "resistivity-and-resistance"
+        },
+        {
+          "question": "A 9.0 V battery drives 0.30 A through a resistor. What is its resistance?",
+          "answers": [
+            "30 Ω",
+            "2.7 Ω",
+            "0.033 Ω",
+            "9.3 Ω"
+          ],
+          "correct": "30 Ω",
+          "article": "ohms-law"
+        },
+        {
+          "question": "Which device does not follow Ohm's law?",
+          "answers": [
+            "A diode",
+            "A carbon resistor",
+            "A copper wire at fixed temperature",
+            "A long metal rod at fixed temperature"
+          ],
+          "correct": "A diode",
+          "article": "ohms-law"
+        },
+        {
+          "question": "A resistor carries 2.0 A at 6.0 V. How much power does it use?",
+          "answers": [
+            "12 W",
+            "3.0 W",
+            "24 W",
+            "8.0 W"
+          ],
+          "correct": "12 W",
+          "article": "electrical-energy-and-power"
+        },
+        {
+          "question": "You double the current through a fixed resistor. The power it uses becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Half as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "electrical-energy-and-power"
+        },
+        {
+          "question": "What does a kilowatt-hour measure?",
+          "answers": [
+            "Energy",
+            "Power",
+            "Current",
+            "Voltage"
+          ],
+          "correct": "Energy",
+          "article": "electrical-energy-and-power"
+        }
+      ]
+    },
+    {
+      "id": "circuits",
+      "title": "DC circuits",
+      "articles": [
+        "electromotive-force",
+        "resistors-in-series-and-parallel",
+        "kirchhoffs-rules"
+      ],
+      "next": [
+        "rc"
+      ],
+      "questions": [
+        {
+          "question": "When does a battery's terminal voltage equal its emf?",
+          "answers": [
+            "When no current flows",
+            "When the current is largest",
+            "When it is short-circuited",
+            "Only when it is being charged"
+          ],
+          "correct": "When no current flows",
+          "article": "electromotive-force"
+        },
+        {
+          "question": "A 12.0 V battery with internal resistance 0.10 Ω delivers 10 A. What is its terminal voltage?",
+          "answers": [
+            "11.0 V",
+            "12.0 V",
+            "13.0 V",
+            "2.0 V"
+          ],
+          "correct": "11.0 V",
+          "article": "electromotive-force"
+        },
+        {
+          "question": "What is the same for every resistor in series?",
+          "answers": [
+            "Current",
+            "Voltage",
+            "Power",
+            "Resistance"
+          ],
+          "correct": "Current",
+          "article": "resistors-in-series-and-parallel"
+        },
+        {
+          "question": "What is the same for every resistor in parallel?",
+          "answers": [
+            "Voltage",
+            "Current",
+            "Power",
+            "Resistance"
+          ],
+          "correct": "Voltage",
+          "article": "resistors-in-series-and-parallel"
+        },
+        {
+          "question": "What is the equivalent resistance of 6.0 Ω and 3.0 Ω in parallel?",
+          "answers": [
+            "2.0 Ω",
+            "9.0 Ω",
+            "4.5 Ω",
+            "0.50 Ω"
+          ],
+          "correct": "2.0 Ω",
+          "article": "resistors-in-series-and-parallel"
+        },
+        {
+          "question": "How does the equivalent resistance of a parallel group compare with its resistors?",
+          "answers": [
+            "It is less than the smallest one",
+            "It is more than the largest one",
+            "It is their average",
+            "It equals the smallest one"
+          ],
+          "correct": "It is less than the smallest one",
+          "article": "resistors-in-series-and-parallel"
+        },
+        {
+          "question": "What does Kirchhoff's junction rule say?",
+          "answers": [
+            "Current into a junction equals current out",
+            "Voltages at a junction add to zero",
+            "Power into a junction is zero",
+            "All branch currents are equal"
+          ],
+          "correct": "Current into a junction equals current out",
+          "article": "kirchhoffs-rules"
+        },
+        {
+          "question": "What does Kirchhoff's loop rule say?",
+          "answers": [
+            "Voltage changes around a closed loop add to zero",
+            "Currents around a closed loop add to zero",
+            "Resistances around a loop are equal",
+            "Every element in a loop has the same voltage"
+          ],
+          "correct": "Voltage changes around a closed loop add to zero",
+          "article": "kirchhoffs-rules"
+        },
+        {
+          "question": "Which conservation law is behind the loop rule?",
+          "answers": [
+            "Conservation of energy",
+            "Conservation of charge",
+            "Conservation of momentum",
+            "Conservation of mass"
+          ],
+          "correct": "Conservation of energy",
+          "article": "kirchhoffs-rules"
+        },
+        {
+          "question": "You cross a resistor in the same direction as the current. The potential change is:",
+          "answers": [
+            "−IR",
+            "+IR",
+            "Zero",
+            "+I²R"
+          ],
+          "correct": "−IR",
+          "article": "kirchhoffs-rules"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors",
+      "title": "Semiconductors",
+      "articles": [
+        "band-theory-of-solids",
+        "semiconductors-and-doping",
+        "semiconductor-devices"
+      ],
+      "next": [
+        "magnetic-force"
+      ],
+      "questions": [
+        {
+          "question": "What is a band gap?",
+          "answers": [
+            "A range of energies electrons in the solid can't have",
+            "The empty space between neighbouring atoms in a solid",
+            "The voltage needed to melt the solid",
+            "The energy lost each time two electrons collide"
+          ],
+          "correct": "A range of energies electrons in the solid can't have",
+          "article": "band-theory-of-solids"
+        },
+        {
+          "question": "Why does an insulator conduct so poorly?",
+          "answers": [
+            "A large gap separates its full valence band from its conduction band",
+            "It has no electrons at all in its valence band",
+            "Its valence band is only half full, so electrons get stuck",
+            "Its conduction band is completely full, so nothing can move"
+          ],
+          "correct": "A large gap separates its full valence band from its conduction band",
+          "article": "band-theory-of-solids"
+        },
+        {
+          "question": "How does a semiconductor's band gap compare with an insulator's?",
+          "answers": [
+            "It is smaller",
+            "It is larger",
+            "It is the same",
+            "A semiconductor has no bands"
+          ],
+          "correct": "It is smaller",
+          "article": "band-theory-of-solids"
+        },
+        {
+          "question": "What happens to a semiconductor's conductivity as it warms up?",
+          "answers": [
+            "It rises, because more electrons reach the conduction band",
+            "It falls, because electrons collide more and more often",
+            "It stays the same, because doping fixes it",
+            "It falls to zero, because the bands disappear"
+          ],
+          "correct": "It rises, because more electrons reach the conduction band",
+          "article": "band-theory-of-solids"
+        },
+        {
+          "question": "What is a hole?",
+          "answers": [
+            "A missing electron in the valence band that acts like a positive charge",
+            "A gap in the crystal where a whole atom is missing",
+            "An extra electron in the conduction band that carries current",
+            "A proton that moves through the crystal when a field is applied"
+          ],
+          "correct": "A missing electron in the valence band that acts like a positive charge",
+          "article": "semiconductors-and-doping"
+        },
+        {
+          "question": "What does doping mean?",
+          "answers": [
+            "Swapping some atoms for atoms of another element",
+            "Heating the crystal until it melts",
+            "Coating the crystal with metal",
+            "Removing every impurity"
+          ],
+          "correct": "Swapping some atoms for atoms of another element",
+          "article": "semiconductors-and-doping"
+        },
+        {
+          "question": "Silicon is doped with an element that has five valence electrons. What do you get?",
+          "answers": [
+            "An n-type semiconductor",
+            "A p-type semiconductor",
+            "An insulator",
+            "A superconductor"
+          ],
+          "correct": "An n-type semiconductor",
+          "article": "semiconductors-and-doping"
+        },
+        {
+          "question": "What are the majority carriers in a p-type semiconductor?",
+          "answers": [
+            "Holes",
+            "Free electrons",
+            "Protons",
+            "Ions"
+          ],
+          "correct": "Holes",
+          "article": "semiconductors-and-doping"
+        },
+        {
+          "question": "What does a p-n junction diode do?",
+          "answers": [
+            "Lets current through mainly in one direction",
+            "Amplifies current in both directions",
+            "Stores charge like a battery",
+            "Keeps resistance constant in both directions"
+          ],
+          "correct": "Lets current through mainly in one direction",
+          "article": "semiconductor-devices"
+        },
+        {
+          "question": "How does current change with voltage in a forward-biased diode?",
+          "answers": [
+            "It rises exponentially",
+            "It rises in a straight line",
+            "It stays constant",
+            "It falls"
+          ],
+          "correct": "It rises exponentially",
+          "article": "semiconductor-devices"
+        },
+        {
+          "question": "In a transistor, what does a small base current do?",
+          "answers": [
+            "Controls a much larger collector current",
+            "Permanently blocks the collector current",
+            "Turns the collector current into heat",
+            "Charges the collector like a capacitor"
+          ],
+          "correct": "Controls a much larger collector current",
+          "article": "semiconductor-devices"
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "title": "RC circuits",
+      "articles": [
+        "rc-circuits"
+      ],
+      "next": [
+        "magnetic-force"
+      ],
+      "questions": [
+        {
+          "question": "What is the time constant of an RC circuit?",
+          "answers": [
+            "RC",
+            "R/C",
+            "C/R",
+            "1/(RC)"
+          ],
+          "correct": "RC",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "A 2.0 MΩ resistor is in series with a 3.0 μF capacitor. What is the time constant?",
+          "answers": [
+            "6.0 s",
+            "0.67 s",
+            "1.5 s",
+            "6.0 ms"
+          ],
+          "correct": "6.0 s",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "An uncharged capacitor starts charging through a resistor. What is the current at the first instant?",
+          "answers": [
+            "ε/R",
+            "Zero",
+            "εC",
+            "ε/(RC)"
+          ],
+          "correct": "ε/R",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "After one time constant, about how full is a charging capacitor?",
+          "answers": [
+            "63%",
+            "37%",
+            "50%",
+            "100%"
+          ],
+          "correct": "63%",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "After one time constant, about how much charge is left on a discharging capacitor?",
+          "answers": [
+            "37%",
+            "63%",
+            "50%",
+            "0%"
+          ],
+          "correct": "37%",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "What is the current long after a capacitor has started charging?",
+          "answers": [
+            "Zero",
+            "ε/R",
+            "ε/(2R)",
+            "It keeps growing"
+          ],
+          "correct": "Zero",
+          "article": "rc-circuits"
+        },
+        {
+          "question": "You make the resistor larger. What happens to the charging time?",
+          "answers": [
+            "It gets longer",
+            "It gets shorter",
+            "It stays the same",
+            "The capacitor never charges"
+          ],
+          "correct": "It gets longer",
+          "article": "rc-circuits"
+        }
+      ]
+    },
+    {
+      "id": "magnetic-force",
+      "title": "Magnetic force",
+      "articles": [
+        "magnetic-fields-and-lines",
+        "motion-of-a-charged-particle-in-a-magnetic-field"
+      ],
+      "next": [
+        "force-on-current",
+        "field-sources"
+      ],
+      "questions": [
+        {
+          "question": "Which expression gives the magnetic force on a moving charge?",
+          "answers": [
+            "qv⃗ × B⃗",
+            "qv⃗ · B⃗",
+            "qB⃗/v",
+            "qE⃗"
+          ],
+          "correct": "qv⃗ × B⃗",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "What magnetic force acts on a charge at rest?",
+          "answers": [
+            "Zero",
+            "qB",
+            "qvB",
+            "q/B"
+          ],
+          "correct": "Zero",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "A charge moves parallel to a magnetic field. What is the force on it?",
+          "answers": [
+            "Zero",
+            "qvB",
+            "½qvB",
+            "2qvB"
+          ],
+          "correct": "Zero",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "A proton moves right through a field that points into the page. Which way is the force on it?",
+          "answers": [
+            "Up the page",
+            "Down the page",
+            "Out of the page",
+            "Left"
+          ],
+          "correct": "Up the page",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "How do magnetic field lines differ from electrostatic field lines?",
+          "answers": [
+            "They form closed loops",
+            "They can cross",
+            "They start on north poles and stop at south poles",
+            "They don't show field strength"
+          ],
+          "correct": "They form closed loops",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "Why does a steady magnetic field never change a particle's speed?",
+          "answers": [
+            "The force is always perpendicular to the velocity",
+            "The force is always zero",
+            "The force is along the velocity",
+            "The force acts only on charges at rest"
+          ],
+          "correct": "The force is always perpendicular to the velocity",
+          "article": "magnetic-fields-and-lines"
+        },
+        {
+          "question": "A charge moves perpendicular to a uniform magnetic field. What path does it follow?",
+          "answers": [
+            "A circle",
+            "A straight line",
+            "A parabola",
+            "An ellipse"
+          ],
+          "correct": "A circle",
+          "article": "motion-of-a-charged-particle-in-a-magnetic-field"
+        },
+        {
+          "question": "What is the radius of that path?",
+          "answers": [
+            "mv/(qB)",
+            "qB/(mv)",
+            "mvB/q",
+            "qv/(mB)"
+          ],
+          "correct": "mv/(qB)",
+          "article": "motion-of-a-charged-particle-in-a-magnetic-field"
+        },
+        {
+          "question": "You double the particle's speed. What happens to the time for one orbit?",
+          "answers": [
+            "It stays the same",
+            "It doubles",
+            "It halves",
+            "It grows four times"
+          ],
+          "correct": "It stays the same",
+          "article": "motion-of-a-charged-particle-in-a-magnetic-field"
+        },
+        {
+          "question": "A charge has velocity components both along and across the field. What path does it follow?",
+          "answers": [
+            "A helix",
+            "A circle",
+            "A straight line",
+            "A parabola"
+          ],
+          "correct": "A helix",
+          "article": "motion-of-a-charged-particle-in-a-magnetic-field"
+        }
+      ]
+    },
+    {
+      "id": "force-on-current",
+      "title": "Forces on currents",
+      "articles": [
+        "magnetic-force-on-a-current-carrying-conductor",
+        "force-and-torque-on-a-current-loop",
+        "the-hall-effect"
+      ],
+      "next": [
+        "magnetic-materials"
+      ],
+      "questions": [
+        {
+          "question": "Which expression gives the force on a straight wire in a uniform field?",
+          "answers": [
+            "Il⃗ × B⃗",
+            "Il⃗ · B⃗",
+            "IB⃗/l",
+            "I²l⃗ × B⃗"
+          ],
+          "correct": "Il⃗ × B⃗",
+          "article": "magnetic-force-on-a-current-carrying-conductor"
+        },
+        {
+          "question": "A 0.50 m wire carries 4.0 A at right angles to a 0.20 T field. What is the force on it?",
+          "answers": [
+            "0.40 N",
+            "1.6 N",
+            "0.040 N",
+            "10 N"
+          ],
+          "correct": "0.40 N",
+          "article": "magnetic-force-on-a-current-carrying-conductor"
+        },
+        {
+          "question": "Your right thumb points along a wire's current. What do your curled fingers show?",
+          "answers": [
+            "The direction of the field around the wire",
+            "The direction of the force on the wire",
+            "The direction the electrons drift",
+            "The direction of the electric field in the wire"
+          ],
+          "correct": "The direction of the field around the wire",
+          "article": "magnetic-force-on-a-current-carrying-conductor"
+        },
+        {
+          "question": "What is the net force on a current loop in a uniform magnetic field?",
+          "answers": [
+            "Zero",
+            "NIAB",
+            "IlB",
+            "2IlB"
+          ],
+          "correct": "Zero",
+          "article": "force-and-torque-on-a-current-loop"
+        },
+        {
+          "question": "What is the size of a current loop's magnetic dipole moment?",
+          "answers": [
+            "NIA",
+            "NI/A",
+            "IA/N",
+            "NIB"
+          ],
+          "correct": "NIA",
+          "article": "force-and-torque-on-a-current-loop"
+        },
+        {
+          "question": "Which expression gives the torque on a current loop?",
+          "answers": [
+            "μ⃗ × B⃗",
+            "μ⃗ · B⃗",
+            "I⃗ × B⃗",
+            "μB²"
+          ],
+          "correct": "μ⃗ × B⃗",
+          "article": "force-and-torque-on-a-current-loop"
+        },
+        {
+          "question": "In a DC motor, what does the magnetic torque do?",
+          "answers": [
+            "Turns the current loop",
+            "Heats the magnet",
+            "Creates the current",
+            "Cancels the field"
+          ],
+          "correct": "Turns the current loop",
+          "article": "force-and-torque-on-a-current-loop"
+        },
+        {
+          "question": "Crossed electric and magnetic fields act on a beam. Which speed passes straight through?",
+          "answers": [
+            "E/B",
+            "B/E",
+            "EB",
+            "qE/B"
+          ],
+          "correct": "E/B",
+          "article": "the-hall-effect"
+        },
+        {
+          "question": "What can the Hall effect tell you about a metal?",
+          "answers": [
+            "The sign of its charge carriers",
+            "Its melting point",
+            "Its mass",
+            "Its dielectric constant"
+          ],
+          "correct": "The sign of its charge carriers",
+          "article": "the-hall-effect"
+        }
+      ]
+    },
+    {
+      "id": "field-sources",
+      "title": "Fields from currents",
+      "articles": [
+        "the-biot-savart-law",
+        "magnetic-field-due-to-a-thin-straight-wire",
+        "magnetic-field-of-a-current-loop",
+        "magnetic-force-between-two-parallel-currents"
+      ],
+      "next": [
+        "ampere"
+      ],
+      "questions": [
+        {
+          "question": "What does the Biot-Savart law give?",
+          "answers": [
+            "The field made by a small piece of current",
+            "The force between two charges",
+            "The emf from a changing flux",
+            "The energy in a capacitor"
+          ],
+          "correct": "The field made by a small piece of current",
+          "article": "the-biot-savart-law"
+        },
+        {
+          "question": "How does the field from a current element depend on its distance r?",
+          "answers": [
+            "As 1/r²",
+            "As 1/r",
+            "As 1/r³",
+            "It doesn't depend on r"
+          ],
+          "correct": "As 1/r²",
+          "article": "the-biot-savart-law"
+        },
+        {
+          "question": "What is the field at distance R from a long straight wire?",
+          "answers": [
+            "μ₀I/(2πR)",
+            "μ₀I/(4πR²)",
+            "μ₀I/(2R)",
+            "μ₀IR/2"
+          ],
+          "correct": "μ₀I/(2πR)",
+          "article": "magnetic-field-due-to-a-thin-straight-wire"
+        },
+        {
+          "question": "What is the field 0.020 m from a long wire carrying 10 A? (μ₀ = 4π × 10⁻⁷ T·m/A)",
+          "answers": [
+            "1.0 × 10⁻⁴ T",
+            "1.0 × 10⁻² T",
+            "3.1 × 10⁻⁴ T",
+            "5.0 × 10⁻³ T"
+          ],
+          "correct": "1.0 × 10⁻⁴ T",
+          "article": "magnetic-field-due-to-a-thin-straight-wire"
+        },
+        {
+          "question": "What shape are the field lines around a long straight wire?",
+          "answers": [
+            "Circles centred on the wire",
+            "Straight lines away from the wire",
+            "Lines parallel to the wire",
+            "Spirals into the wire"
+          ],
+          "correct": "Circles centred on the wire",
+          "article": "magnetic-field-due-to-a-thin-straight-wire"
+        },
+        {
+          "question": "What is the field at the centre of a circular loop of radius R?",
+          "answers": [
+            "μ₀I/(2R)",
+            "μ₀I/(2πR)",
+            "μ₀I/(4πR²)",
+            "Zero"
+          ],
+          "correct": "μ₀I/(2R)",
+          "article": "magnetic-field-of-a-current-loop"
+        },
+        {
+          "question": "Two parallel wires carry current in the same direction. What do they do?",
+          "answers": [
+            "Attract",
+            "Repel",
+            "Rotate",
+            "Nothing"
+          ],
+          "correct": "Attract",
+          "article": "magnetic-force-between-two-parallel-currents"
+        },
+        {
+          "question": "You double the current in both of two parallel wires. The force between them becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Half as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "magnetic-force-between-two-parallel-currents"
+        }
+      ]
+    },
+    {
+      "id": "ampere",
+      "title": "Ampère's law",
+      "articles": [
+        "amperes-law",
+        "solenoids-and-toroids"
+      ],
+      "next": [
+        "magnetic-materials"
+      ],
+      "questions": [
+        {
+          "question": "What does Ampère's law relate?",
+          "answers": [
+            "The field around a closed path and the current through it",
+            "The flux through a surface and the charge inside",
+            "The emf in a loop and its resistance",
+            "The force on a charge and its speed"
+          ],
+          "correct": "The field around a closed path and the current through it",
+          "article": "amperes-law"
+        },
+        {
+          "question": "A closed path encloses no net current. What is ∮B⃗ · dl⃗ around it?",
+          "answers": [
+            "Zero",
+            "μ₀I",
+            "It must be infinite",
+            "B times the area"
+          ],
+          "correct": "Zero",
+          "article": "amperes-law"
+        },
+        {
+          "question": "Two wires inside a path carry 5 A up and 3 A down. What net current does Ampère's law use?",
+          "answers": [
+            "2 A",
+            "8 A",
+            "5 A",
+            "15 A"
+          ],
+          "correct": "2 A",
+          "article": "amperes-law"
+        },
+        {
+          "question": "Inside a thick wire with uniform current, how does B change with distance r from the centre?",
+          "answers": [
+            "It grows in proportion to r",
+            "It falls as 1/r",
+            "It is zero",
+            "It is constant"
+          ],
+          "correct": "It grows in proportion to r",
+          "article": "amperes-law"
+        },
+        {
+          "question": "What is the field inside a long solenoid?",
+          "answers": [
+            "μ₀nI",
+            "μ₀I/(2πR)",
+            "μ₀I/(2R)",
+            "μ₀n/I"
+          ],
+          "correct": "μ₀nI",
+          "article": "solenoids-and-toroids"
+        },
+        {
+          "question": "In B = μ₀nI, what is n?",
+          "answers": [
+            "Turns per unit length",
+            "Total number of turns",
+            "Electrons per unit volume",
+            "The index of refraction"
+          ],
+          "correct": "Turns per unit length",
+          "article": "solenoids-and-toroids"
+        },
+        {
+          "question": "What is the field like inside a long solenoid?",
+          "answers": [
+            "Nearly uniform",
+            "Zero",
+            "Strongest at the walls and zero in the middle",
+            "It falls as 1/r from the axis"
+          ],
+          "correct": "Nearly uniform",
+          "article": "solenoids-and-toroids"
+        },
+        {
+          "question": "How does the field inside a toroid vary?",
+          "answers": [
+            "As 1/r",
+            "As 1/r²",
+            "It is uniform",
+            "It grows with r"
+          ],
+          "correct": "As 1/r",
+          "article": "solenoids-and-toroids"
+        }
+      ]
+    },
+    {
+      "id": "magnetic-materials",
+      "title": "Magnetic materials",
+      "articles": [
+        "magnetism-in-matter"
+      ],
+      "next": [
+        "faraday"
+      ],
+      "questions": [
+        {
+          "question": "What are the three main classes of magnetic material?",
+          "answers": [
+            "Paramagnetic, diamagnetic and ferromagnetic",
+            "Conducting, insulating and semiconducting",
+            "Polar, nonpolar and ionic",
+            "North, south and neutral"
+          ],
+          "correct": "Paramagnetic, diamagnetic and ferromagnetic",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "How do paramagnetic materials respond to a field?",
+          "answers": [
+            "Their dipoles partly line up with it",
+            "Their dipoles line up fully and stay that way",
+            "They develop dipoles that oppose it",
+            "They don't respond"
+          ],
+          "correct": "Their dipoles partly line up with it",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "What happens in a diamagnetic material?",
+          "answers": [
+            "Induced dipoles oppose the applied field",
+            "Permanent dipoles strengthen the applied field",
+            "Magnetic domains lock into place",
+            "Free charges cancel the field completely"
+          ],
+          "correct": "Induced dipoles oppose the applied field",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "What sign is the magnetic susceptibility of a diamagnetic material?",
+          "answers": [
+            "Negative",
+            "Positive",
+            "Always zero",
+            "It changes with the field"
+          ],
+          "correct": "Negative",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "What is a magnetic domain?",
+          "answers": [
+            "A region where the dipoles all point the same way",
+            "The space around a magnet where it attracts iron",
+            "A single atom that has a magnetic dipole",
+            "The end of a bar magnet where the field leaves"
+          ],
+          "correct": "A region where the dipoles all point the same way",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "Why can iron stay magnetized after the field is removed?",
+          "answers": [
+            "Its domains stay partly aligned",
+            "Its electrons stop moving",
+            "It has gained a net charge",
+            "It has turned diamagnetic"
+          ],
+          "correct": "Its domains stay partly aligned",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "What is hysteresis?",
+          "answers": [
+            "The magnetization depends on the material's past, not just the field now",
+            "The material loses all magnetization as soon as the field is removed",
+            "The field inside the material always cancels the field outside",
+            "The magnetization is always exactly proportional to the field now"
+          ],
+          "correct": "The magnetization depends on the material's past, not just the field now",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "Which materials have dipoles that line up in domains?",
+          "answers": [
+            "Ferromagnetic",
+            "Paramagnetic",
+            "Diamagnetic",
+            "All of them"
+          ],
+          "correct": "Ferromagnetic",
+          "article": "magnetism-in-matter"
+        }
+      ]
+    },
+    {
+      "id": "faraday",
+      "title": "Faraday and Lenz",
+      "articles": [
+        "faradays-law",
+        "lenzs-law"
+      ],
+      "next": [
+        "motional"
+      ],
+      "questions": [
+        {
+          "question": "What does Faraday's law say creates an emf in a loop?",
+          "answers": [
+            "A changing magnetic flux",
+            "A strong steady magnetic field",
+            "A charge at rest nearby",
+            "A large resistance"
+          ],
+          "correct": "A changing magnetic flux",
+          "article": "faradays-law"
+        },
+        {
+          "question": "Which of these induces no emf in a loop?",
+          "answers": [
+            "Holding it still in a steady field",
+            "Pulling it out of the field",
+            "Rotating it in the field",
+            "Making the field stronger"
+          ],
+          "correct": "Holding it still in a steady field",
+          "article": "faradays-law"
+        },
+        {
+          "question": "What unit measures magnetic flux?",
+          "answers": [
+            "The weber, 1 T·m²",
+            "The tesla, 1 N/(A·m)",
+            "The henry, 1 V·s/A",
+            "The farad, 1 C/V"
+          ],
+          "correct": "The weber, 1 T·m²",
+          "article": "faradays-law"
+        },
+        {
+          "question": "Flux through a 100-turn coil changes by 0.020 Wb in 0.50 s. What is the average emf?",
+          "answers": [
+            "4.0 V",
+            "0.040 V",
+            "1.0 V",
+            "400 V"
+          ],
+          "correct": "4.0 V",
+          "article": "faradays-law"
+        },
+        {
+          "question": "You give a coil twice as many turns with the same flux change. The emf:",
+          "answers": [
+            "Doubles",
+            "Halves",
+            "Stays the same",
+            "Grows four times"
+          ],
+          "correct": "Doubles",
+          "article": "faradays-law"
+        },
+        {
+          "question": "What does Lenz's law tell you?",
+          "answers": [
+            "The induced emf opposes the change in flux that causes it",
+            "The induced emf always adds to the change in flux",
+            "The induced emf always drives a clockwise current",
+            "The induced emf depends on the loop's resistance"
+          ],
+          "correct": "The induced emf opposes the change in flux that causes it",
+          "article": "lenzs-law"
+        },
+        {
+          "question": "A magnet's north pole moves toward a loop. What does the near face of the loop act like?",
+          "answers": [
+            "A north pole that repels the magnet",
+            "A south pole that attracts the magnet",
+            "Neither, since no current flows",
+            "A north pole that attracts the magnet"
+          ],
+          "correct": "A north pole that repels the magnet",
+          "article": "lenzs-law"
+        },
+        {
+          "question": "Which principle does Lenz's law reflect?",
+          "answers": [
+            "Conservation of energy",
+            "Conservation of mass",
+            "Conservation of charge",
+            "Superposition"
+          ],
+          "correct": "Conservation of energy",
+          "article": "lenzs-law"
+        },
+        {
+          "question": "The flux through a loop is decreasing. Which way is the induced field inside the loop?",
+          "answers": [
+            "The same way as the original field",
+            "Opposite to the original field",
+            "Perpendicular to the original field",
+            "There is no induced field"
+          ],
+          "correct": "The same way as the original field",
+          "article": "lenzs-law"
+        }
+      ]
+    },
+    {
+      "id": "motional",
+      "title": "Generators",
+      "articles": [
+        "motional-emf",
+        "induced-electric-fields",
+        "electric-generators-and-back-emf"
+      ],
+      "next": [
+        "inductance"
+      ],
+      "questions": [
+        {
+          "question": "A rod of length l moves at speed v at right angles to a field B. What is the emf across it?",
+          "answers": [
+            "Blv",
+            "Bl/v",
+            "Bv/l",
+            "½Blv²"
+          ],
+          "correct": "Blv",
+          "article": "motional-emf"
+        },
+        {
+          "question": "A 0.50 m rod moves at 4.0 m/s across a 0.30 T field. What is the emf?",
+          "answers": [
+            "0.60 V",
+            "2.4 V",
+            "0.15 V",
+            "6.0 V"
+          ],
+          "correct": "0.60 V",
+          "article": "motional-emf"
+        },
+        {
+          "question": "You pull a rod along rails in a field and a current flows. Where does the electrical energy come from?",
+          "answers": [
+            "The work you do pulling the rod",
+            "The magnet slowly losing its field",
+            "The resistance of the rails",
+            "The static charge on the rod"
+          ],
+          "correct": "The work you do pulling the rod",
+          "article": "motional-emf"
+        },
+        {
+          "question": "How does an induced electric field differ from one made by static charges?",
+          "answers": [
+            "It is nonconservative, so its loop integral isn't zero",
+            "It can't push charges",
+            "It exists only inside wires",
+            "It always points away from positive charge"
+          ],
+          "correct": "It is nonconservative, so its loop integral isn't zero",
+          "article": "induced-electric-fields"
+        },
+        {
+          "question": "What creates an induced electric field?",
+          "answers": [
+            "A changing magnetic flux",
+            "A steady magnetic field",
+            "A steady current",
+            "A charge at rest"
+          ],
+          "correct": "A changing magnetic flux",
+          "article": "induced-electric-fields"
+        },
+        {
+          "question": "What does an electric generator do?",
+          "answers": [
+            "Turns mechanical energy into electrical energy",
+            "Turns electrical energy into mechanical energy",
+            "Stores charge",
+            "Raises the voltage of a battery"
+          ],
+          "correct": "Turns mechanical energy into electrical energy",
+          "article": "electric-generators-and-back-emf"
+        },
+        {
+          "question": "What is the peak emf of a coil with N turns and area A rotating at ω in a field B?",
+          "answers": [
+            "NBAω",
+            "NBA/ω",
+            "BAω/N",
+            "NBAω²"
+          ],
+          "correct": "NBAω",
+          "article": "electric-generators-and-back-emf"
+        },
+        {
+          "question": "What is back emf in a motor?",
+          "answers": [
+            "An induced emf that opposes the supplied emf",
+            "The emf left over when the motor is off",
+            "The emf that starts the motor",
+            "A fault caused by reversed wires"
+          ],
+          "correct": "An induced emf that opposes the supplied emf",
+          "article": "electric-generators-and-back-emf"
+        }
+      ]
+    },
+    {
+      "id": "inductance",
+      "title": "Inductance",
+      "articles": [
+        "mutual-inductance",
+        "self-inductance-and-inductors",
+        "energy-in-a-magnetic-field"
+      ],
+      "next": [
+        "rl-lc"
+      ],
+      "questions": [
+        {
+          "question": "What is mutual inductance?",
+          "answers": [
+            "A changing current in one circuit induces an emf in another",
+            "A steady current in one circuit induces an emf in another",
+            "A changing current induces an emf in its own circuit",
+            "Two circuits joined in parallel share the same emf"
+          ],
+          "correct": "A changing current in one circuit induces an emf in another",
+          "article": "mutual-inductance"
+        },
+        {
+          "question": "What unit measures inductance?",
+          "answers": [
+            "Henry",
+            "Farad",
+            "Weber",
+            "Tesla"
+          ],
+          "correct": "Henry",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "What is the emf across an inductor?",
+          "answers": [
+            "−L(dI/dt)",
+            "−LI",
+            "−I/L",
+            "−½LI²"
+          ],
+          "correct": "−L(dI/dt)",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "Current through an inductor is steady. What emf does it induce in itself?",
+          "answers": [
+            "Zero",
+            "LI",
+            "½LI²",
+            "L/I"
+          ],
+          "correct": "Zero",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "Current in a 0.20 H inductor changes at 30 A/s. What is the size of the emf?",
+          "answers": [
+            "6.0 V",
+            "150 V",
+            "0.0067 V",
+            "3.0 V"
+          ],
+          "correct": "6.0 V",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "You double the number of turns on a solenoid, keeping its length and area. Its self-inductance becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Half as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "Which expression gives the energy stored in an inductor?",
+          "answers": [
+            "½LI²",
+            "LI²",
+            "½LI",
+            "½L²I"
+          ],
+          "correct": "½LI²",
+          "article": "energy-in-a-magnetic-field"
+        },
+        {
+          "question": "How much energy does a 2.0 H inductor store with 3.0 A through it?",
+          "answers": [
+            "9.0 J",
+            "18 J",
+            "6.0 J",
+            "3.0 J"
+          ],
+          "correct": "9.0 J",
+          "article": "energy-in-a-magnetic-field"
+        },
+        {
+          "question": "Where is the energy of an inductor stored?",
+          "answers": [
+            "In its magnetic field",
+            "In its electric field",
+            "In its resistance",
+            "In its insulation"
+          ],
+          "correct": "In its magnetic field",
+          "article": "energy-in-a-magnetic-field"
+        }
+      ]
+    },
+    {
+      "id": "rl-lc",
+      "title": "RL and LC circuits",
+      "articles": [
+        "rl-circuits",
+        "oscillations-in-an-lc-circuit"
+      ],
+      "next": [
+        "em-waves"
+      ],
+      "questions": [
+        {
+          "question": "What is the time constant of an RL circuit?",
+          "answers": [
+            "L/R",
+            "R/L",
+            "LR",
+            "1/(LR)"
+          ],
+          "correct": "L/R",
+          "article": "rl-circuits"
+        },
+        {
+          "question": "A 4.0 H inductor is in series with a 2.0 Ω resistor. What is the time constant?",
+          "answers": [
+            "2.0 s",
+            "8.0 s",
+            "0.50 s",
+            "0.13 s"
+          ],
+          "correct": "2.0 s",
+          "article": "rl-circuits"
+        },
+        {
+          "question": "You connect an RL circuit to a battery. What is the current at the first instant?",
+          "answers": [
+            "Zero",
+            "ε/R",
+            "ε/L",
+            "0.63ε/R"
+          ],
+          "correct": "Zero",
+          "article": "rl-circuits"
+        },
+        {
+          "question": "Why doesn't the current in an RL circuit jump straight to its final value?",
+          "answers": [
+            "The inductor's emf opposes the change in current",
+            "The battery needs time to charge",
+            "The resistor starts out infinite",
+            "The inductor blocks all direct current forever"
+          ],
+          "correct": "The inductor's emf opposes the change in current",
+          "article": "rl-circuits"
+        },
+        {
+          "question": "Long after connecting an RL circuit to a battery, what is the current?",
+          "answers": [
+            "ε/R",
+            "Zero",
+            "εL/R",
+            "It keeps growing"
+          ],
+          "correct": "ε/R",
+          "article": "rl-circuits"
+        },
+        {
+          "question": "In an ideal LC circuit, what happens to the energy?",
+          "answers": [
+            "It swaps back and forth between the capacitor and inductor",
+            "It is slowly lost as heat in the inductor",
+            "It stays in the capacitor's electric field",
+            "It grows a little with each cycle"
+          ],
+          "correct": "It swaps back and forth between the capacitor and inductor",
+          "article": "oscillations-in-an-lc-circuit"
+        },
+        {
+          "question": "What is the angular frequency of an LC circuit?",
+          "answers": [
+            "1/√(LC)",
+            "√(LC)",
+            "1/(LC)",
+            "L/C"
+          ],
+          "correct": "1/√(LC)",
+          "article": "oscillations-in-an-lc-circuit"
+        },
+        {
+          "question": "The capacitor in an LC circuit is fully charged. What is the current at that moment?",
+          "answers": [
+            "Zero",
+            "Its maximum",
+            "Half its maximum",
+            "ε/R"
+          ],
+          "correct": "Zero",
+          "article": "oscillations-in-an-lc-circuit"
+        },
+        {
+          "question": "You make L four times larger in an LC circuit. The oscillation frequency:",
+          "answers": [
+            "Halves",
+            "Doubles",
+            "Drops to a quarter",
+            "Stays the same"
+          ],
+          "correct": "Halves",
+          "article": "oscillations-in-an-lc-circuit"
+        }
+      ]
+    },
+    {
+      "id": "em-waves",
+      "title": "Maxwell and EM waves",
+      "articles": [
+        "maxwells-equations-and-electromagnetic-waves",
+        "plane-electromagnetic-waves"
+      ],
+      "next": [
+        "light-energy"
+      ],
+      "questions": [
+        {
+          "question": "What did Maxwell add to Ampère's law?",
+          "answers": [
+            "A displacement current from changing electric flux",
+            "A magnetic charge that makes field lines end",
+            "A resistance term for current in real wires",
+            "An emf from changing magnetic flux"
+          ],
+          "correct": "A displacement current from changing electric flux",
+          "article": "maxwells-equations-and-electromagnetic-waves"
+        },
+        {
+          "question": "What does Gauss's law for magnetism say?",
+          "answers": [
+            "There are no magnetic monopoles, so net magnetic flux is zero",
+            "Magnetic flux equals the enclosed current",
+            "Magnetic fields come only from static charge",
+            "Magnetic field lines end on south poles"
+          ],
+          "correct": "There are no magnetic monopoles, so net magnetic flux is zero",
+          "article": "maxwells-equations-and-electromagnetic-waves"
+        },
+        {
+          "question": "How does an electromagnetic wave keep itself going?",
+          "answers": [
+            "Changing electric and magnetic fields create each other",
+            "Electric charges travel along with the wave",
+            "Vibrating air molecules pass the wave along",
+            "A steady current in the source keeps feeding it"
+          ],
+          "correct": "Changing electric and magnetic fields create each other",
+          "article": "maxwells-equations-and-electromagnetic-waves"
+        },
+        {
+          "question": "Who first confirmed Maxwell's predicted waves by experiment?",
+          "answers": [
+            "Heinrich Hertz",
+            "Michael Faraday",
+            "Isaac Newton",
+            "Thomas Young"
+          ],
+          "correct": "Heinrich Hertz",
+          "article": "maxwells-equations-and-electromagnetic-waves"
+        },
+        {
+          "question": "How are E⃗, B⃗ and the direction of travel arranged in a plane EM wave?",
+          "answers": [
+            "All perpendicular to each other",
+            "All parallel",
+            "E⃗ and B⃗ parallel, both across the direction of travel",
+            "E⃗ along the direction of travel, B⃗ across it"
+          ],
+          "correct": "All perpendicular to each other",
+          "article": "plane-electromagnetic-waves"
+        },
+        {
+          "question": "Which expression gives the speed of light in vacuum?",
+          "answers": [
+            "1/√(ε₀μ₀)",
+            "√(ε₀μ₀)",
+            "1/(ε₀μ₀)",
+            "ε₀/μ₀"
+          ],
+          "correct": "1/√(ε₀μ₀)",
+          "article": "plane-electromagnetic-waves"
+        },
+        {
+          "question": "An EM wave has a peak electric field of 300 V/m. What is its peak magnetic field?",
+          "answers": [
+            "1.0 × 10⁻⁶ T",
+            "9.0 × 10¹⁰ T",
+            "1.0 × 10⁻³ T",
+            "300 T"
+          ],
+          "correct": "1.0 × 10⁻⁶ T",
+          "article": "plane-electromagnetic-waves"
+        },
+        {
+          "question": "What kind of motion makes a charge send out electromagnetic waves?",
+          "answers": [
+            "Acceleration",
+            "Rest",
+            "Constant velocity",
+            "None, since charges never radiate"
+          ],
+          "correct": "Acceleration",
+          "article": "plane-electromagnetic-waves"
+        }
+      ]
+    },
+    {
+      "id": "light-energy",
+      "title": "Light energy and spectrum",
+      "articles": [
+        "energy-carried-by-electromagnetic-waves",
+        "the-electromagnetic-spectrum"
+      ],
+      "next": [
+        "reflection-refraction"
+      ],
+      "questions": [
+        {
+          "question": "You double the electric field amplitude of an EM wave. Its intensity becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Half as large",
+            "Unchanged"
+          ],
+          "correct": "Four times as large",
+          "article": "energy-carried-by-electromagnetic-waves"
+        },
+        {
+          "question": "What does the Poynting vector describe?",
+          "answers": [
+            "The flow of energy per unit area and time",
+            "The direction the wave is polarized in",
+            "The force per unit charge in the wave",
+            "The number of waves passing per second"
+          ],
+          "correct": "The flow of energy per unit area and time",
+          "article": "energy-carried-by-electromagnetic-waves"
+        },
+        {
+          "question": "How is the energy of an EM wave in vacuum shared?",
+          "answers": [
+            "Equally between the electric and magnetic fields",
+            "Entirely in the electric field",
+            "Entirely in the magnetic field",
+            "Mostly in the magnetic field, with a little in the electric"
+          ],
+          "correct": "Equally between the electric and magnetic fields",
+          "article": "energy-carried-by-electromagnetic-waves"
+        },
+        {
+          "question": "What happens to the intensity when you stand twice as far from a small bulb that shines equally in all directions?",
+          "answers": [
+            "It drops to a quarter",
+            "It halves",
+            "It stays the same",
+            "It drops to an eighth"
+          ],
+          "correct": "It drops to a quarter",
+          "article": "energy-carried-by-electromagnetic-waves"
+        },
+        {
+          "question": "How are speed, frequency and wavelength related for light in vacuum?",
+          "answers": [
+            "c = fλ",
+            "c = f/λ",
+            "c = λ/f",
+            "c = f + λ"
+          ],
+          "correct": "c = fλ",
+          "article": "the-electromagnetic-spectrum"
+        },
+        {
+          "question": "What is the wavelength of a 100 MHz radio wave?",
+          "answers": [
+            "3.0 m",
+            "0.33 m",
+            "30 m",
+            "3.0 × 10¹⁶ m"
+          ],
+          "correct": "3.0 m",
+          "article": "the-electromagnetic-spectrum"
+        },
+        {
+          "question": "Which list runs from longest to shortest wavelength?",
+          "answers": [
+            "Radio, infrared, visible, X-ray",
+            "X-ray, visible, infrared, radio",
+            "Visible, radio, X-ray, infrared",
+            "Infrared, radio, visible, X-ray"
+          ],
+          "correct": "Radio, infrared, visible, X-ray",
+          "article": "the-electromagnetic-spectrum"
+        },
+        {
+          "question": "Which visible colour has the longest wavelength?",
+          "answers": [
+            "Red",
+            "Violet",
+            "Green",
+            "Blue"
+          ],
+          "correct": "Red",
+          "article": "the-electromagnetic-spectrum"
+        },
+        {
+          "question": "Which of these has the highest frequency?",
+          "answers": [
+            "Gamma rays",
+            "Microwaves",
+            "Ultraviolet light",
+            "Radio waves"
+          ],
+          "correct": "Gamma rays",
+          "article": "the-electromagnetic-spectrum"
+        }
+      ]
+    },
+    {
+      "id": "reflection-refraction",
+      "title": "Reflection and refraction",
+      "articles": [
+        "the-propagation-of-light",
+        "the-law-of-reflection",
+        "refraction"
+      ],
+      "next": [
+        "total-reflection",
+        "polarization"
+      ],
+      "questions": [
+        {
+          "question": "What is a material's index of refraction?",
+          "answers": [
+            "The speed of light in vacuum divided by its speed in the material",
+            "Its speed in the material divided by its speed in vacuum",
+            "The angle of the refracted ray",
+            "The wavelength divided by the frequency"
+          ],
+          "correct": "The speed of light in vacuum divided by its speed in the material",
+          "article": "the-propagation-of-light"
+        },
+        {
+          "question": "Light travels at 2.0 × 10⁸ m/s in a material. What is its index of refraction? (c = 3.0 × 10⁸ m/s)",
+          "answers": [
+            "1.5",
+            "0.67",
+            "6.0",
+            "1.0"
+          ],
+          "correct": "1.5",
+          "article": "the-propagation-of-light"
+        },
+        {
+          "question": "What does the ray model assume about light?",
+          "answers": [
+            "It travels in straight lines until something changes its path",
+            "It spreads out in circles from every point it reaches",
+            "It can move only through empty space",
+            "It curves toward whichever medium is denser"
+          ],
+          "correct": "It travels in straight lines until something changes its path",
+          "article": "the-propagation-of-light"
+        },
+        {
+          "question": "A ray hits a mirror at 30° from the normal. At what angle from the normal does it reflect?",
+          "answers": [
+            "30°",
+            "60°",
+            "15°",
+            "90°"
+          ],
+          "correct": "30°",
+          "article": "the-law-of-reflection"
+        },
+        {
+          "question": "Why can't you see your reflection in a sheet of paper?",
+          "answers": [
+            "Its rough surface scatters light in many directions",
+            "Paper absorbs all light",
+            "Paper doesn't obey the law of reflection",
+            "Paper lets all light pass through"
+          ],
+          "correct": "Its rough surface scatters light in many directions",
+          "article": "the-law-of-reflection"
+        },
+        {
+          "question": "Light passes from air into water. Which way does it bend?",
+          "answers": [
+            "Toward the normal",
+            "Away from the normal",
+            "It never bends",
+            "Back into the air"
+          ],
+          "correct": "Toward the normal",
+          "article": "refraction"
+        },
+        {
+          "question": "Which equation is Snell's law?",
+          "answers": [
+            "n₁ sin θ₁ = n₂ sin θ₂",
+            "n₁ cos θ₁ = n₂ cos θ₂",
+            "n₁/sin θ₁ = n₂/sin θ₂",
+            "n₁θ₂ = n₂θ₁"
+          ],
+          "correct": "n₁ sin θ₁ = n₂ sin θ₂",
+          "article": "refraction"
+        },
+        {
+          "question": "Light goes from air (n = 1.00) into glass (n = 1.50) at 30°. What is the angle in the glass?",
+          "answers": [
+            "19.5°",
+            "48.6°",
+            "20.0°",
+            "45.0°"
+          ],
+          "correct": "19.5°",
+          "article": "refraction"
+        }
+      ]
+    },
+    {
+      "id": "total-reflection",
+      "title": "Critical angle and colour",
+      "articles": [
+        "total-internal-reflection",
+        "dispersion"
+      ],
+      "next": [
+        "mirrors"
+      ],
+      "questions": [
+        {
+          "question": "What is the critical angle?",
+          "answers": [
+            "The incident angle that gives a refraction angle of 90°",
+            "The angle at which reflected light is polarized",
+            "The largest angle a mirror can reflect",
+            "The angle at which light stops moving"
+          ],
+          "correct": "The incident angle that gives a refraction angle of 90°",
+          "article": "total-internal-reflection"
+        },
+        {
+          "question": "When can total internal reflection happen?",
+          "answers": [
+            "When light goes from a higher index to a lower one at a large enough angle",
+            "When light goes from a lower index to a higher one",
+            "When light hits a boundary exactly along the normal",
+            "At any boundary if the light is bright enough"
+          ],
+          "correct": "When light goes from a higher index to a lower one at a large enough angle",
+          "article": "total-internal-reflection"
+        },
+        {
+          "question": "Light in glass (n = 1.50) meets air (n = 1.00). What is the critical angle?",
+          "answers": [
+            "41.8°",
+            "48.2°",
+            "33.7°",
+            "56.3°"
+          ],
+          "correct": "41.8°",
+          "article": "total-internal-reflection"
+        },
+        {
+          "question": "How does light stay inside an optical fibre?",
+          "answers": [
+            "Total internal reflection at the walls",
+            "A metal coating absorbs stray light",
+            "The fibre has a lower index than its cladding",
+            "The fibre is a vacuum tube"
+          ],
+          "correct": "Total internal reflection at the walls",
+          "article": "total-internal-reflection"
+        },
+        {
+          "question": "Why do diamonds sparkle?",
+          "answers": [
+            "A high index gives a small critical angle, so light reflects many times inside",
+            "A low index gives a large critical angle, so light leaves at once",
+            "They absorb every colour except white and send that back",
+            "Their polished surfaces reflect all light before it enters"
+          ],
+          "correct": "A high index gives a small critical angle, so light reflects many times inside",
+          "article": "total-internal-reflection"
+        },
+        {
+          "question": "What is dispersion?",
+          "answers": [
+            "White light spreading into its colours",
+            "Light bouncing off a rough surface",
+            "Light bending around an edge",
+            "Light losing energy with distance"
+          ],
+          "correct": "White light spreading into its colours",
+          "article": "dispersion"
+        },
+        {
+          "question": "Why does a prism separate colours?",
+          "answers": [
+            "The index of refraction depends on wavelength",
+            "Each colour reflects at its own angle",
+            "The prism adds colour to the light",
+            "Red light moves slower than violet in glass"
+          ],
+          "correct": "The index of refraction depends on wavelength",
+          "article": "dispersion"
+        },
+        {
+          "question": "Which colour bends the most in glass?",
+          "answers": [
+            "Violet",
+            "Red",
+            "Yellow",
+            "All bend equally"
+          ],
+          "correct": "Violet",
+          "article": "dispersion"
+        },
+        {
+          "question": "What combines to make a rainbow?",
+          "answers": [
+            "Refraction, reflection and dispersion in water drops",
+            "Diffraction of sunlight around the edges of clouds",
+            "Polarization of sunlight by the air",
+            "Total internal reflection of light inside clouds"
+          ],
+          "correct": "Refraction, reflection and dispersion in water drops",
+          "article": "dispersion"
+        }
+      ]
+    },
+    {
+      "id": "polarization",
+      "title": "Polarization",
+      "articles": [
+        "polarization"
+      ],
+      "next": [
+        "double-slit"
+      ],
+      "questions": [
+        {
+          "question": "What does the polarization direction of light describe?",
+          "answers": [
+            "The direction of its electric field",
+            "The direction it travels",
+            "The direction of its magnetic field",
+            "Its colour"
+          ],
+          "correct": "The direction of its electric field",
+          "article": "polarization"
+        },
+        {
+          "question": "Unpolarized light passes through one ideal polarizing filter. How much intensity gets through?",
+          "answers": [
+            "Half",
+            "All",
+            "A quarter",
+            "None"
+          ],
+          "correct": "Half",
+          "article": "polarization"
+        },
+        {
+          "question": "Which equation is Malus's law?",
+          "answers": [
+            "I = I₀ cos² θ",
+            "I = I₀ cos θ",
+            "I = I₀ sin² θ",
+            "I = I₀/θ²"
+          ],
+          "correct": "I = I₀ cos² θ",
+          "article": "polarization"
+        },
+        {
+          "question": "Polarized light meets a filter whose axis is at 60° to it. What fraction gets through?",
+          "answers": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "√3/2"
+          ],
+          "correct": "1/4",
+          "article": "polarization"
+        },
+        {
+          "question": "Two ideal polarizing filters are crossed at 90°. How much light gets through both?",
+          "answers": [
+            "None",
+            "Half",
+            "A quarter",
+            "All"
+          ],
+          "correct": "None",
+          "article": "polarization"
+        },
+        {
+          "question": "What happens when light reflects at Brewster's angle?",
+          "answers": [
+            "The reflected light is completely polarized",
+            "All of the light is reflected",
+            "The transmitted light is completely blocked",
+            "The reflected light splits into colours"
+          ],
+          "correct": "The reflected light is completely polarized",
+          "article": "polarization"
+        },
+        {
+          "question": "Which equation gives Brewster's angle?",
+          "answers": [
+            "tan θ_b = n₂/n₁",
+            "sin θ_b = n₂/n₁",
+            "cos θ_b = n₂/n₁",
+            "tan θ_b = n₁n₂"
+          ],
+          "correct": "tan θ_b = n₂/n₁",
+          "article": "polarization"
+        },
+        {
+          "question": "Why do polarizing sunglasses cut glare from water?",
+          "answers": [
+            "Light reflected off water is mostly horizontally polarized",
+            "Light reflected off water is mostly vertically polarized",
+            "Light reflected off water is mostly ultraviolet",
+            "The lenses refract the glare away from your eyes"
+          ],
+          "correct": "Light reflected off water is mostly horizontally polarized",
+          "article": "polarization"
+        },
+        {
+          "question": "What does polarization show about light?",
+          "answers": [
+            "It is a transverse wave",
+            "It is a longitudinal wave",
+            "It has mass",
+            "It needs a medium"
+          ],
+          "correct": "It is a transverse wave",
+          "article": "polarization"
+        }
+      ]
+    },
+    {
+      "id": "mirrors",
+      "title": "Mirrors",
+      "articles": [
+        "images-formed-by-plane-mirrors",
+        "spherical-mirrors"
+      ],
+      "next": [
+        "lenses"
+      ],
+      "questions": [
+        {
+          "question": "What kind of image does a plane mirror form?",
+          "answers": [
+            "Virtual, upright and the same size",
+            "Real, upright and the same size",
+            "Virtual, inverted and smaller",
+            "Real, inverted and the same size"
+          ],
+          "correct": "Virtual, upright and the same size",
+          "article": "images-formed-by-plane-mirrors"
+        },
+        {
+          "question": "You stand 2.0 m in front of a plane mirror. How far are you from your image?",
+          "answers": [
+            "4.0 m",
+            "2.0 m",
+            "1.0 m",
+            "0 m"
+          ],
+          "correct": "4.0 m",
+          "article": "images-formed-by-plane-mirrors"
+        },
+        {
+          "question": "What is the focal length of a spherical mirror with radius of curvature R?",
+          "answers": [
+            "R/2",
+            "R",
+            "2R",
+            "R/4"
+          ],
+          "correct": "R/2",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "Which mirror brings parallel rays together at a focus?",
+          "answers": [
+            "A concave mirror",
+            "A convex mirror",
+            "A plane mirror",
+            "Any mirror"
+          ],
+          "correct": "A concave mirror",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "An object is 30 cm from a concave mirror with a 10 cm focal length. Where is the image?",
+          "answers": [
+            "15 cm in front of the mirror",
+            "7.5 cm in front of the mirror",
+            "15 cm behind the mirror",
+            "20 cm in front of the mirror"
+          ],
+          "correct": "15 cm in front of the mirror",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "What does a negative magnification mean?",
+          "answers": [
+            "The image is inverted",
+            "The image is smaller",
+            "The image is virtual",
+            "There is no image"
+          ],
+          "correct": "The image is inverted",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "What does a negative image distance mean for a mirror?",
+          "answers": [
+            "The image is virtual, behind the mirror",
+            "The image is real, in front of the mirror",
+            "The image is inverted",
+            "The mirror is concave"
+          ],
+          "correct": "The image is virtual, behind the mirror",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "Why are parabolic mirrors used in telescopes instead of spherical ones?",
+          "answers": [
+            "They have no spherical aberration",
+            "They have no focal point",
+            "They make every image virtual",
+            "They have no comatic aberration"
+          ],
+          "correct": "They have no spherical aberration",
+          "article": "spherical-mirrors"
+        }
+      ]
+    },
+    {
+      "id": "lenses",
+      "title": "Lenses",
+      "articles": [
+        "images-formed-by-refraction",
+        "thin-lenses"
+      ],
+      "next": [
+        "instruments"
+      ],
+      "questions": [
+        {
+          "question": "Why does a fish in water look closer to the surface than it is?",
+          "answers": [
+            "Light bends away from the normal as it leaves the water",
+            "Light bends toward the normal as it leaves the water",
+            "Light travels faster in water than in air",
+            "The surface reflects a virtual image of the fish"
+          ],
+          "correct": "Light bends away from the normal as it leaves the water",
+          "article": "images-formed-by-refraction"
+        },
+        {
+          "question": "A coin lies 1.33 m deep in water (n = 1.33). How deep does it look from straight above in air?",
+          "answers": [
+            "1.00 m",
+            "1.33 m",
+            "1.77 m",
+            "0.67 m"
+          ],
+          "correct": "1.00 m",
+          "article": "images-formed-by-refraction"
+        },
+        {
+          "question": "What does a converging lens do to rays parallel to its axis?",
+          "answers": [
+            "Bends them to cross at the focal point",
+            "Spreads them as if from the focal point",
+            "Lets them through unchanged",
+            "Reflects them back"
+          ],
+          "correct": "Bends them to cross at the focal point",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "Which image can you project on a screen?",
+          "answers": [
+            "A real image",
+            "A virtual image",
+            "Either kind",
+            "Neither kind"
+          ],
+          "correct": "A real image",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "An object is 30 cm from a converging lens with a 20 cm focal length. How far away is the image?",
+          "answers": [
+            "60 cm",
+            "12 cm",
+            "50 cm",
+            "10 cm"
+          ],
+          "correct": "60 cm",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "What is the magnification of that image?",
+          "answers": [
+            "−2.0",
+            "2.0",
+            "−0.50",
+            "0.50"
+          ],
+          "correct": "−2.0",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "What kind of image does a single diverging lens make of a real object?",
+          "answers": [
+            "Always virtual",
+            "Always real",
+            "Real if the object is far away",
+            "Always inverted"
+          ],
+          "correct": "Always virtual",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "An object sits inside the focal length of a converging lens. What is its image like?",
+          "answers": [
+            "Virtual, upright and enlarged",
+            "Real, inverted and enlarged",
+            "Real, upright and smaller",
+            "Virtual, inverted and smaller"
+          ],
+          "correct": "Virtual, upright and enlarged",
+          "article": "thin-lenses"
+        },
+        {
+          "question": "What does the lens maker's equation use to find f?",
+          "answers": [
+            "The two radii of curvature and the indices of refraction",
+            "The object distance and the image distance",
+            "The wavelength of light and the lens diameter",
+            "The object height and the image height"
+          ],
+          "correct": "The two radii of curvature and the indices of refraction",
+          "article": "thin-lenses"
+        }
+      ]
+    },
+    {
+      "id": "instruments",
+      "title": "Optical instruments",
+      "articles": [
+        "the-eye",
+        "the-simple-magnifier",
+        "microscopes-and-telescopes"
+      ],
+      "next": [
+        "review"
+      ],
+      "questions": [
+        {
+          "question": "What is accommodation in the eye?",
+          "answers": [
+            "Changing the lens's focal length to focus",
+            "Changing the pupil's size to let in light",
+            "Moving the retina forward to focus",
+            "Turning both eyes toward an object"
+          ],
+          "correct": "Changing the lens's focal length to focus",
+          "article": "the-eye"
+        },
+        {
+          "question": "What is the optical power of a lens with a focal length of 0.50 m?",
+          "answers": [
+            "2.0 D",
+            "0.50 D",
+            "5.0 D",
+            "50 D"
+          ],
+          "correct": "2.0 D",
+          "article": "the-eye"
+        },
+        {
+          "question": "Which lens corrects nearsightedness?",
+          "answers": [
+            "A diverging lens",
+            "A converging lens",
+            "A flat piece of glass",
+            "A cylindrical mirror"
+          ],
+          "correct": "A diverging lens",
+          "article": "the-eye"
+        },
+        {
+          "question": "What can't a farsighted person see clearly?",
+          "answers": [
+            "Near objects",
+            "Far objects",
+            "Colours",
+            "Objects to the side"
+          ],
+          "correct": "Near objects",
+          "article": "the-eye"
+        },
+        {
+          "question": "Where do you put an object to use a simple magnifier?",
+          "answers": [
+            "Within the lens's focal length",
+            "Beyond twice the focal length",
+            "Exactly at your near point",
+            "Infinitely far away"
+          ],
+          "correct": "Within the lens's focal length",
+          "article": "the-simple-magnifier"
+        },
+        {
+          "question": "Which magnifying lens gives the greatest angular magnification?",
+          "answers": [
+            "One with a short focal length",
+            "One with a long focal length",
+            "One with a large diameter",
+            "One that is perfectly flat"
+          ],
+          "correct": "One with a short focal length",
+          "article": "the-simple-magnifier"
+        },
+        {
+          "question": "What does the objective of a compound microscope do?",
+          "answers": [
+            "Forms a real, enlarged image for the eyepiece",
+            "Forms the final virtual image that you see",
+            "Blocks stray light from reaching the eyepiece",
+            "Shrinks the object so the eyepiece can fit it"
+          ],
+          "correct": "Forms a real, enlarged image for the eyepiece",
+          "article": "microscopes-and-telescopes"
+        },
+        {
+          "question": "What is the size of the angular magnification of a telescope with f = 1000 mm objective and f = 25 mm eyepiece?",
+          "answers": [
+            "40",
+            "25",
+            "0.025",
+            "1025"
+          ],
+          "correct": "40",
+          "article": "microscopes-and-telescopes"
+        },
+        {
+          "question": "How do you find the overall magnification of a microscope?",
+          "answers": [
+            "Multiply the objective's and eyepiece's magnifications",
+            "Add the objective's and eyepiece's magnifications",
+            "Subtract the eyepiece's from the objective's",
+            "Use only the eyepiece's magnification"
+          ],
+          "correct": "Multiply the objective's and eyepiece's magnifications",
+          "article": "microscopes-and-telescopes"
+        }
+      ]
+    },
+    {
+      "id": "double-slit",
+      "title": "Double-slit interference",
+      "articles": [
+        "huygenss-principle",
+        "youngs-double-slit-interference",
+        "mathematics-of-interference"
+      ],
+      "next": [
+        "thin-films"
+      ],
+      "questions": [
+        {
+          "question": "What does Huygens's principle say?",
+          "answers": [
+            "Every point on a wave front is a source of wavelets",
+            "Every wave front travels as a single straight ray",
+            "Every wave front fades with distance from its source",
+            "Two wave fronts can never pass through each other"
+          ],
+          "correct": "Every point on a wave front is a source of wavelets",
+          "article": "huygenss-principle"
+        },
+        {
+          "question": "What did Young's double-slit experiment show?",
+          "answers": [
+            "Light behaves as a wave",
+            "Light travels instantly",
+            "Light has a negative charge",
+            "Light can't bend"
+          ],
+          "correct": "Light behaves as a wave",
+          "article": "youngs-double-slit-interference"
+        },
+        {
+          "question": "What makes two sources coherent?",
+          "answers": [
+            "They keep a constant phase relation",
+            "They have the same brightness",
+            "They are the same size",
+            "They are the same distance from the screen"
+          ],
+          "correct": "They keep a constant phase relation",
+          "article": "youngs-double-slit-interference"
+        },
+        {
+          "question": "Which path difference gives a bright fringe?",
+          "answers": [
+            "A whole number of wavelengths",
+            "A half wavelength",
+            "One and a half wavelengths",
+            "A quarter wavelength"
+          ],
+          "correct": "A whole number of wavelengths",
+          "article": "mathematics-of-interference"
+        },
+        {
+          "question": "Which condition gives the dark fringes of a double slit?",
+          "answers": [
+            "d sin θ = (m + ½)λ",
+            "d sin θ = mλ",
+            "d cos θ = mλ",
+            "d tan θ = 2mλ"
+          ],
+          "correct": "d sin θ = (m + ½)λ",
+          "article": "mathematics-of-interference"
+        },
+        {
+          "question": "You move the two slits closer together. What happens to the fringes?",
+          "answers": [
+            "They spread farther apart",
+            "They move closer together",
+            "They stay where they are",
+            "They disappear at once"
+          ],
+          "correct": "They spread farther apart",
+          "article": "mathematics-of-interference"
+        },
+        {
+          "question": "You switch from red light to blue light. What happens to the fringe spacing?",
+          "answers": [
+            "It gets smaller",
+            "It gets larger",
+            "It stays the same",
+            "The fringes turn white"
+          ],
+          "correct": "It gets smaller",
+          "article": "mathematics-of-interference"
+        },
+        {
+          "question": "Slits 0.10 mm apart are lit with 500 nm light, with a screen 2.0 m away. How far is the first bright fringe from the centre?",
+          "answers": [
+            "10 mm",
+            "1.0 mm",
+            "25 mm",
+            "5.0 mm"
+          ],
+          "correct": "10 mm",
+          "article": "mathematics-of-interference"
+        }
+      ]
+    },
+    {
+      "id": "thin-films",
+      "title": "Thin films",
+      "articles": [
+        "interference-in-thin-films",
+        "the-michelson-interferometer"
+      ],
+      "next": [
+        "single-slit"
+      ],
+      "questions": [
+        {
+          "question": "Which two waves interfere in a thin film?",
+          "answers": [
+            "Those reflected from its top and bottom surfaces",
+            "Those from two different light bulbs",
+            "The electric and magnetic parts of one wave",
+            "The incoming wave and sound in the film"
+          ],
+          "correct": "Those reflected from its top and bottom surfaces",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "When does reflected light gain a 180° phase change?",
+          "answers": [
+            "When it reflects off a medium with a higher index",
+            "When it reflects off a medium with a lower index",
+            "Every time it reflects",
+            "Only when it hits at 90°"
+          ],
+          "correct": "When it reflects off a medium with a higher index",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "Why do soap bubbles show different colours?",
+          "answers": [
+            "Different thicknesses strengthen different wavelengths",
+            "The film refracts each colour like a prism",
+            "The soap absorbs a different colour in each place",
+            "The film polarizes each colour by a different amount"
+          ],
+          "correct": "Different thicknesses strengthen different wavelengths",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "A soap film in air is far thinner than one wavelength. How does it look in reflected light?",
+          "answers": [
+            "Dark",
+            "Bright white",
+            "Red",
+            "Blue"
+          ],
+          "correct": "Dark",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "A coating with an index between those of air and glass is used to cancel reflections. What is its minimum thickness?",
+          "answers": [
+            "A quarter of the wavelength in the coating",
+            "Half the wavelength in the coating",
+            "One full wavelength in the coating",
+            "Twice the wavelength in the coating"
+          ],
+          "correct": "A quarter of the wavelength in the coating",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "What does a Michelson interferometer do to a beam of light?",
+          "answers": [
+            "Splits it in two, then recombines it",
+            "Spreads it into separate colours",
+            "Polarizes it, then blocks half",
+            "Bends it around a narrow slit"
+          ],
+          "correct": "Splits it in two, then recombines it",
+          "article": "the-michelson-interferometer"
+        },
+        {
+          "question": "How far does a mirror move to shift the pattern by one fringe?",
+          "answers": [
+            "λ/2",
+            "λ",
+            "2λ",
+            "λ/4"
+          ],
+          "correct": "λ/2",
+          "article": "the-michelson-interferometer"
+        },
+        {
+          "question": "You move the mirror and count 100 fringes with 600 nm light. How far did it move?",
+          "answers": [
+            "30 μm",
+            "60 μm",
+            "15 μm",
+            "600 nm"
+          ],
+          "correct": "30 μm",
+          "article": "the-michelson-interferometer"
+        }
+      ]
+    },
+    {
+      "id": "single-slit",
+      "title": "Single-slit diffraction",
+      "articles": [
+        "single-slit-diffraction",
+        "intensity-in-single-slit-diffraction"
+      ],
+      "next": [
+        "gratings"
+      ],
+      "questions": [
+        {
+          "question": "What is diffraction?",
+          "answers": [
+            "A wave bending around the edges of an opening or obstacle",
+            "A wave changing direction as it enters a new medium",
+            "A wave reflecting in many directions from a rough surface",
+            "A wave splitting into its colours as it crosses a prism"
+          ],
+          "correct": "A wave bending around the edges of an opening or obstacle",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "What does the pattern from a single slit look like?",
+          "answers": [
+            "A broad bright centre with dimmer, narrower peaks beside it",
+            "Equally bright, evenly spaced lines on both sides of the centre",
+            "A dark centre with bright, equal bands beside it",
+            "One sharp bright line the same width as the slit"
+          ],
+          "correct": "A broad bright centre with dimmer, narrower peaks beside it",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "Which condition gives the dark fringes of a slit of width a?",
+          "answers": [
+            "a sin θ = mλ, with m = ±1, ±2, …",
+            "a sin θ = (m + ½)λ",
+            "a sin θ = mλ, with m = 0 included",
+            "a cos θ = mλ"
+          ],
+          "correct": "a sin θ = mλ, with m = ±1, ±2, …",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "You make the slit narrower. What happens to the central peak?",
+          "answers": [
+            "It gets wider",
+            "It gets narrower",
+            "It stays the same",
+            "It goes dark"
+          ],
+          "correct": "It gets wider",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "Light of 500 nm passes through a slit 1.0 μm wide. At what angle is the first minimum?",
+          "answers": [
+            "30°",
+            "60°",
+            "15°",
+            "45°"
+          ],
+          "correct": "30°",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "Why isn't m = 0 a minimum for a single slit?",
+          "answers": [
+            "It is the direction of the bright central peak",
+            "It would need light of a negative wavelength",
+            "The slit blocks all light in that direction",
+            "It is a minimum, but too faint to notice"
+          ],
+          "correct": "It is the direction of the bright central peak",
+          "article": "single-slit-diffraction"
+        },
+        {
+          "question": "Which expression gives the single-slit intensity, with β = πa sin θ/λ?",
+          "answers": [
+            "I₀(sin β/β)²",
+            "I₀ cos² β",
+            "I₀ sin β",
+            "I₀/β²"
+          ],
+          "correct": "I₀(sin β/β)²",
+          "article": "intensity-in-single-slit-diffraction"
+        },
+        {
+          "question": "About how bright is the first side peak compared with the central one?",
+          "answers": [
+            "4.5%",
+            "50%",
+            "25%",
+            "90%"
+          ],
+          "correct": "4.5%",
+          "article": "intensity-in-single-slit-diffraction"
+        }
+      ]
+    },
+    {
+      "id": "gratings",
+      "title": "Gratings",
+      "articles": [
+        "double-slit-diffraction",
+        "multiple-slit-interference",
+        "diffraction-gratings"
+      ],
+      "next": [
+        "resolution"
+      ],
+      "questions": [
+        {
+          "question": "What shapes the pattern of two slits with real width?",
+          "answers": [
+            "Double-slit interference inside a single-slit diffraction envelope",
+            "Double-slit interference alone, with equally bright fringes",
+            "Single-slit diffraction alone, with no extra fringes",
+            "Refraction at the edges of each slit"
+          ],
+          "correct": "Double-slit interference inside a single-slit diffraction envelope",
+          "article": "double-slit-diffraction"
+        },
+        {
+          "question": "What causes a missing order?",
+          "answers": [
+            "An interference maximum falls on a diffraction minimum",
+            "An interference minimum falls on a diffraction maximum",
+            "Two interference maxima fall on top of each other",
+            "One slit is slightly wider than the other"
+          ],
+          "correct": "An interference maximum falls on a diffraction minimum",
+          "article": "double-slit-diffraction"
+        },
+        {
+          "question": "Two slits are 3 times farther apart than each is wide (d = 3a). Which order is the first one missing?",
+          "answers": [
+            "m = 3",
+            "m = 1",
+            "m = 2",
+            "m = 6"
+          ],
+          "correct": "m = 3",
+          "article": "double-slit-diffraction"
+        },
+        {
+          "question": "What happens to the main maxima as you add more slits?",
+          "answers": [
+            "They get brighter and narrower",
+            "They get dimmer and wider",
+            "They move farther apart",
+            "They disappear"
+          ],
+          "correct": "They get brighter and narrower",
+          "article": "multiple-slit-interference"
+        },
+        {
+          "question": "What is a diffraction grating?",
+          "answers": [
+            "Many evenly spaced parallel slits",
+            "One very narrow slit",
+            "A curved mirror",
+            "Two crossed polarizing filters"
+          ],
+          "correct": "Many evenly spaced parallel slits",
+          "article": "diffraction-gratings"
+        },
+        {
+          "question": "Which condition gives the bright lines of a grating?",
+          "answers": [
+            "d sin θ = mλ",
+            "d sin θ = (m + ½)λ",
+            "d cos θ = mλ",
+            "d = mλ sin θ"
+          ],
+          "correct": "d sin θ = mλ",
+          "article": "diffraction-gratings"
+        },
+        {
+          "question": "A grating has 5000 lines per cm. What is the spacing between its slits?",
+          "answers": [
+            "2.0 μm",
+            "5.0 μm",
+            "0.20 μm",
+            "20 μm"
+          ],
+          "correct": "2.0 μm",
+          "article": "diffraction-gratings"
+        },
+        {
+          "question": "In the first order of a grating, which colour lands farthest from the centre?",
+          "answers": [
+            "Red",
+            "Violet",
+            "Green",
+            "They all land together"
+          ],
+          "correct": "Red",
+          "article": "diffraction-gratings"
+        }
+      ]
+    },
+    {
+      "id": "resolution",
+      "title": "Resolution",
+      "articles": [
+        "circular-apertures-and-resolution"
+      ],
+      "next": [
+        "review"
+      ],
+      "questions": [
+        {
+          "question": "What limits the detail a perfect lens can show?",
+          "answers": [
+            "Diffraction at its aperture",
+            "The colour of its glass",
+            "Its weight",
+            "The speed of light in air"
+          ],
+          "correct": "Diffraction at its aperture",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "What pattern does light make after a small circular hole?",
+          "answers": [
+            "A bright central spot with dimmer rings",
+            "A row of equal lines",
+            "A sharp-edged disk with no rings",
+            "A single dark spot"
+          ],
+          "correct": "A bright central spot with dimmer rings",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "When are two point images just resolvable, by the Rayleigh criterion?",
+          "answers": [
+            "One's central peak falls on the other's first minimum",
+            "Their central peaks overlap exactly",
+            "Their first minima overlap exactly",
+            "They are one wavelength apart"
+          ],
+          "correct": "One's central peak falls on the other's first minimum",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "Which expression gives the minimum resolvable angle for an aperture of diameter D?",
+          "answers": [
+            "1.22λ/D",
+            "1.22D/λ",
+            "λD/1.22",
+            "λ/(2D)"
+          ],
+          "correct": "1.22λ/D",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "You make a telescope's aperture twice as wide. Its smallest resolvable angle:",
+          "answers": [
+            "Halves",
+            "Doubles",
+            "Stays the same",
+            "Drops to a quarter"
+          ],
+          "correct": "Halves",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "Which light lets a microscope resolve finer detail?",
+          "answers": [
+            "Violet",
+            "Red",
+            "Infrared",
+            "Yellow"
+          ],
+          "correct": "Violet",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "What is the smallest angle a 0.10 m telescope can resolve in 500 nm light?",
+          "answers": [
+            "6.1 × 10⁻⁶ rad",
+            "5.0 × 10⁻⁶ rad",
+            "6.1 × 10⁻⁵ rad",
+            "1.6 × 10⁵ rad"
+          ],
+          "correct": "6.1 × 10⁻⁶ rad",
+          "article": "circular-apertures-and-resolution"
+        },
+        {
+          "question": "What happens to a beam of light as it travels a long way?",
+          "answers": [
+            "It spreads out because of diffraction",
+            "It keeps exactly the same width",
+            "It narrows to a point",
+            "It turns into another colour"
+          ],
+          "correct": "It spreads out because of diffraction",
+          "article": "circular-apertures-and-resolution"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Course review",
+      "articles": [
+        "coulombs-law",
+        "applying-gausss-law",
+        "kirchhoffs-rules",
+        "faradays-law",
+        "maxwells-equations-and-electromagnetic-waves",
+        "thin-lenses",
+        "mathematics-of-interference"
+      ],
+      "next": [],
+      "questions": [
+        {
+          "question": "Two charges move to 3 times their original separation. The force between them becomes:",
+          "answers": [
+            "One ninth as large",
+            "One third as large",
+            "Three times as large",
+            "One sixth as large"
+          ],
+          "correct": "One ninth as large",
+          "article": "coulombs-law"
+        },
+        {
+          "question": "What is the electric field inside a hollow charged metal sphere with nothing inside it?",
+          "answers": [
+            "Zero",
+            "σ/ε₀",
+            "Greatest at the centre",
+            "The same as just outside"
+          ],
+          "correct": "Zero",
+          "article": "conductors-in-electrostatic-equilibrium"
+        },
+        {
+          "question": "Which way does the electric field point relative to potential?",
+          "answers": [
+            "From high potential to low potential",
+            "From low potential to high potential",
+            "Along lines of equal potential",
+            "There is no relation"
+          ],
+          "correct": "From high potential to low potential",
+          "article": "determining-field-from-potential"
+        },
+        {
+          "question": "A capacitor stays connected to its battery while a dielectric fills it. What happens to its charge?",
+          "answers": [
+            "It increases",
+            "It decreases",
+            "It stays the same",
+            "It drops to zero"
+          ],
+          "correct": "It increases",
+          "article": "capacitor-with-a-dielectric"
+        },
+        {
+          "question": "Two identical resistors move from series to parallel. Their equivalent resistance becomes:",
+          "answers": [
+            "One quarter as large",
+            "Half as large",
+            "Twice as large",
+            "Four times as large"
+          ],
+          "correct": "One quarter as large",
+          "article": "resistors-in-series-and-parallel"
+        },
+        {
+          "question": "What sets semiconductors apart from metals when heated?",
+          "answers": [
+            "Their resistance usually falls",
+            "Their resistance usually rises",
+            "They stop conducting",
+            "They become magnetic"
+          ],
+          "correct": "Their resistance usually falls",
+          "article": "resistivity-and-resistance"
+        },
+        {
+          "question": "An electron and a proton enter the same magnetic field at the same speed. Which moves in the larger circle?",
+          "answers": [
+            "The proton",
+            "The electron",
+            "Both are the same size",
+            "Neither curves"
+          ],
+          "correct": "The proton",
+          "article": "motion-of-a-charged-particle-in-a-magnetic-field"
+        },
+        {
+          "question": "You double both the current and the turns per metre of a solenoid. The field inside becomes:",
+          "answers": [
+            "Four times as large",
+            "Twice as large",
+            "Unchanged",
+            "Eight times as large"
+          ],
+          "correct": "Four times as large",
+          "article": "solenoids-and-toroids"
+        },
+        {
+          "question": "Which kind of material makes the strongest permanent magnets?",
+          "answers": [
+            "Ferromagnetic",
+            "Paramagnetic",
+            "Diamagnetic",
+            "Dielectric"
+          ],
+          "correct": "Ferromagnetic",
+          "article": "magnetism-in-matter"
+        },
+        {
+          "question": "A coil spins twice as fast in a generator. Its peak emf:",
+          "answers": [
+            "Doubles",
+            "Halves",
+            "Stays the same",
+            "Grows four times"
+          ],
+          "correct": "Doubles",
+          "article": "electric-generators-and-back-emf"
+        },
+        {
+          "question": "Which component opposes sudden changes in current?",
+          "answers": [
+            "An inductor",
+            "A resistor",
+            "A diode",
+            "A battery"
+          ],
+          "correct": "An inductor",
+          "article": "self-inductance-and-inductors"
+        },
+        {
+          "question": "Which of Maxwell's equations describes how a changing magnetic field makes an electric field?",
+          "answers": [
+            "Faraday's law",
+            "Gauss's law",
+            "Gauss's law for magnetism",
+            "The Ampère-Maxwell law"
+          ],
+          "correct": "Faraday's law",
+          "article": "maxwells-equations-and-electromagnetic-waves"
+        },
+        {
+          "question": "Light passes from air into a film with a higher index. What happens to its wavelength?",
+          "answers": [
+            "It gets shorter",
+            "It gets longer",
+            "It stays the same",
+            "It drops to zero"
+          ],
+          "correct": "It gets shorter",
+          "article": "interference-in-thin-films"
+        },
+        {
+          "question": "Which image can a convex mirror make of a real object?",
+          "answers": [
+            "Virtual, upright and smaller",
+            "Real, inverted and larger",
+            "Virtual, upright and larger",
+            "Real, upright and smaller"
+          ],
+          "correct": "Virtual, upright and smaller",
+          "article": "spherical-mirrors"
+        },
+        {
+          "question": "Which observation is best explained by light being a wave?",
+          "answers": [
+            "Interference fringes from two slits",
+            "Sharp shadows of large objects",
+            "A flat mirror's image",
+            "Light travelling in straight lines"
+          ],
+          "correct": "Interference fringes from two slits",
+          "article": "youngs-double-slit-interference"
+        },
+        {
+          "question": "Single-slit minima and double-slit maxima share the form (width) sin θ = mλ. What does the width mean for a single slit?",
+          "answers": [
+            "The width of the slit itself",
+            "The distance between slits",
+            "The distance to the screen",
+            "The width of the screen"
+          ],
+          "correct": "The width of the slit itself",
+          "article": "single-slit-diffraction"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Dummy linear",
+  "icon": "\ud83e\uddea",
+  "color": "teal",
+  "roadmap": [
+    {
+      "id": "s1",
+      "title": "Stop 1",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Stop 2",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Stop 3",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "title": "Dummy branching",
+  "description": "Dummy text for testing",
+  "icon": "globe",
+  "color": "purple",
+  "roadmap": [
+    {
+      "id": "start",
+      "title": "Start",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ],
+      "next": [
+        "left",
+        "middle",
+        "right"
+      ]
+    },
+    {
+      "id": "left",
+      "title": "Left side",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ],
+      "next": [
+        "deep"
+      ]
+    },
+    {
+      "id": "middle",
+      "title": "Middle with a longer title",
+      "articles": [
+        "one",
+        "two"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ],
+      "next": [
+        "end"
+      ]
+    },
+    {
+      "id": "right",
+      "title": "Right side",
+      "articles": [
+        "two"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "two"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "two"
+        }
+      ],
+      "next": [
+        "end"
+      ]
+    },
+    {
+      "id": "deep",
+      "title": "Deeper left",
+      "articles": [
+        "one"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "one"
+        }
+      ],
+      "next": [
+        "end"
+      ]
+    },
+    {
+      "id": "end",
+      "title": "End",
+      "articles": [
+        "two"
+      ],
+      "questions": [
+        {
+          "question": "Question 1",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "two"
+        },
+        {
+          "question": "Question 2",
+          "answers": [
+            "Right",
+            "Wrong A",
+            "Wrong B"
+          ],
+          "correct": "Right",
+          "article": "two"
+        }
+      ]
+    }
+  ]
+}

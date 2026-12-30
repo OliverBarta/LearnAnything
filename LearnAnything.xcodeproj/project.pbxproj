@@ -6,14 +6,48 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A7B3AA0230E58BBD00C3663B /* Lessons in Resources */ = {isa = PBXBuildFile; fileRef = A7B3AA0130E58BBD00C3663B /* Lessons */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A7B3AA1730E58BBD00C3663B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7B33D7F30E58BBD00C3663B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7B33D8630E58BBD00C3663B;
+			remoteInfo = LearnAnything;
+		};
+		A7B3AA2730E58BBD00C3663B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7B33D7F30E58BBD00C3663B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7B33D8630E58BBD00C3663B;
+			remoteInfo = LearnAnything;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		A7B33D8730E58BBD00C3663B /* LearnAnything.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LearnAnything.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7B3AA0130E58BBD00C3663B /* Lessons */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Lessons; sourceTree = "<group>"; };
+		A7B3AA1030E58BBD00C3663B /* LearnAnythingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LearnAnythingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7B3AA2030E58BBD00C3663B /* LearnAnythingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LearnAnythingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A7B33D8930E58BBD00C3663B /* LearnAnything */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LearnAnything;
+			sourceTree = "<group>";
+		};
+		A7B3AA1130E58BBD00C3663B /* LearnAnythingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LearnAnythingTests;
+			sourceTree = "<group>";
+		};
+		A7B3AA2130E58BBD00C3663B /* LearnAnythingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LearnAnythingUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +60,30 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A7B3AA1330E58BBD00C3663B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7B3AA2330E58BBD00C3663B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		A7B33D7E30E58BBD00C3663B = {
 			isa = PBXGroup;
 			children = (
+				A7B3AA0130E58BBD00C3663B /* Lessons */,
 				A7B33D8930E58BBD00C3663B /* LearnAnything */,
+				A7B3AA1130E58BBD00C3663B /* LearnAnythingTests */,
+				A7B3AA2130E58BBD00C3663B /* LearnAnythingUITests */,
 				A7B33D8830E58BBD00C3663B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +92,8 @@
 			isa = PBXGroup;
 			children = (
 				A7B33D8730E58BBD00C3663B /* LearnAnything.app */,
+				A7B3AA1030E58BBD00C3663B /* LearnAnythingTests.xctest */,
+				A7B3AA2030E58BBD00C3663B /* LearnAnythingUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +123,52 @@
 			productReference = A7B33D8730E58BBD00C3663B /* LearnAnything.app */;
 			productType = "com.apple.product-type.application";
 		};
+		A7B3AA1530E58BBD00C3663B /* LearnAnythingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7B3AA1830E58BBD00C3663B /* Build configuration list for PBXNativeTarget "LearnAnythingTests" */;
+			buildPhases = (
+				A7B3AA1230E58BBD00C3663B /* Sources */,
+				A7B3AA1330E58BBD00C3663B /* Frameworks */,
+				A7B3AA1430E58BBD00C3663B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7B3AA1630E58BBD00C3663B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A7B3AA1130E58BBD00C3663B /* LearnAnythingTests */,
+			);
+			name = LearnAnythingTests;
+			packageProductDependencies = (
+			);
+			productName = LearnAnythingTests;
+			productReference = A7B3AA1030E58BBD00C3663B /* LearnAnythingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A7B3AA2530E58BBD00C3663B /* LearnAnythingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7B3AA2830E58BBD00C3663B /* Build configuration list for PBXNativeTarget "LearnAnythingUITests" */;
+			buildPhases = (
+				A7B3AA2230E58BBD00C3663B /* Sources */,
+				A7B3AA2330E58BBD00C3663B /* Frameworks */,
+				A7B3AA2430E58BBD00C3663B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7B3AA2630E58BBD00C3663B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A7B3AA2130E58BBD00C3663B /* LearnAnythingUITests */,
+			);
+			name = LearnAnythingUITests;
+			packageProductDependencies = (
+			);
+			productName = LearnAnythingUITests;
+			productReference = A7B3AA2030E58BBD00C3663B /* LearnAnythingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +181,14 @@
 				TargetAttributes = {
 					A7B33D8630E58BBD00C3663B = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					A7B3AA1530E58BBD00C3663B = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = A7B33D8630E58BBD00C3663B;
+					};
+					A7B3AA2530E58BBD00C3663B = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = A7B33D8630E58BBD00C3663B;
 					};
 				};
 			};
@@ -100,12 +207,29 @@
 			projectRoot = "";
 			targets = (
 				A7B33D8630E58BBD00C3663B /* LearnAnything */,
+				A7B3AA1530E58BBD00C3663B /* LearnAnythingTests */,
+				A7B3AA2530E58BBD00C3663B /* LearnAnythingUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		A7B33D8530E58BBD00C3663B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7B3AA0230E58BBD00C3663B /* Lessons in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7B3AA1430E58BBD00C3663B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7B3AA2430E58BBD00C3663B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +246,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A7B3AA1230E58BBD00C3663B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7B3AA2230E58BBD00C3663B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A7B3AA1630E58BBD00C3663B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7B33D8630E58BBD00C3663B /* LearnAnything */;
+			targetProxy = A7B3AA1730E58BBD00C3663B /* PBXContainerItemProxy */;
+		};
+		A7B3AA2630E58BBD00C3663B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7B33D8630E58BBD00C3663B /* LearnAnything */;
+			targetProxy = A7B3AA2730E58BBD00C3663B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		A7B33D9030E58BBE00C3663B /* Debug */ = {
@@ -310,6 +461,76 @@
 			};
 			name = Release;
 		};
+		A7B3AA1930E58BBD00C3663B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8M379LYGHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliver.LearnAnythingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LearnAnything.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LearnAnything";
+			};
+			name = Debug;
+		};
+		A7B3AA1A30E58BBD00C3663B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8M379LYGHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliver.LearnAnythingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LearnAnything.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LearnAnything";
+			};
+			name = Release;
+		};
+		A7B3AA2930E58BBD00C3663B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8M379LYGHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliver.LearnAnythingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LearnAnything;
+			};
+			name = Debug;
+		};
+		A7B3AA2A30E58BBD00C3663B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8M379LYGHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oliver.LearnAnythingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LearnAnything;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +548,24 @@
 			buildConfigurations = (
 				A7B33D9330E58BBE00C3663B /* Debug */,
 				A7B33D9430E58BBE00C3663B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7B3AA1830E58BBD00C3663B /* Build configuration list for PBXNativeTarget "LearnAnythingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7B3AA1930E58BBD00C3663B /* Debug */,
+				A7B3AA1A30E58BBD00C3663B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7B3AA2830E58BBD00C3663B /* Build configuration list for PBXNativeTarget "LearnAnythingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7B3AA2930E58BBD00C3663B /* Debug */,
+				A7B3AA2A30E58BBD00C3663B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
